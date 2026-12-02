@@ -1,6 +1,6 @@
 {
  "cuenta": "fundacionballetdecucuta",
- "hora_local": "13:00 y 20:00 America/Bogota",
+ "hora_local": "10:00, 13:00, 17:00 y 20:00 America/Bogota (10 y 17 = serie ¿Por qué elegirnos?, desde el 5 dic 2026)",
  "cola": [
   {
    "fecha": "2026-11-26",
@@ -157,12 +157,29 @@
   },
   {
    "fecha": "2026-12-04",
+   "hora": "17",
+   "tipo": "video",
+   "fuente": "pendiente",
+   "nota": "Reservado: video de cierre total de El Rey Ratón (lo envía la Fundación). Mientras siga \"pendiente\", NO se publica nada en este turno."
+  },
+  {
+   "fecha": "2026-12-04",
    "hora": "20",
    "tipo": "video",
    "fuente": "instagram",
    "ig_media_id": "17879090853627636",
    "permalink": "https://www.instagram.com/reel/Ddd-C2sxJjW/",
    "nota": "🩰🤍 Hay etapas de sus vidas que pasan demasiado rápido… hagámoslas inolvidables."
+  },
+  {
+   "fecha": "2026-12-05",
+   "hora": "10",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p01_serie.mp4",
+   "nota": "p01_serie",
+   "imagen_fija": "img/p01_serie.jpg",
+   "serie": "por_que_elegirnos"
   },
   {
    "fecha": "2026-12-05",
@@ -175,12 +192,32 @@
   },
   {
    "fecha": "2026-12-05",
+   "hora": "17",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p02_trayectoria.mp4",
+   "nota": "p02_trayectoria",
+   "imagen_fija": "img/p02_trayectoria.jpg",
+   "serie": "por_que_elegirnos"
+  },
+  {
+   "fecha": "2026-12-05",
    "hora": "20",
    "tipo": "video",
    "fuente": "instagram",
    "ig_media_id": "17955077231968137",
    "permalink": "https://www.instagram.com/reel/DLk9B2TOiqe/",
    "nota": "🌊🩰 ¡Una clausura inolvidable! En la Fundación Ballet de Cúcuta, vivimos una experiencia ún"
+  },
+  {
+   "fecha": "2026-12-06",
+   "hora": "10",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p03_vaganova.mp4",
+   "nota": "p03_vaganova",
+   "imagen_fija": "img/p03_vaganova.jpg",
+   "serie": "por_que_elegirnos"
   },
   {
    "fecha": "2026-12-06",
@@ -193,12 +230,32 @@
   },
   {
    "fecha": "2026-12-06",
+   "hora": "17",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p04_maestras.mp4",
+   "nota": "p04_maestras",
+   "imagen_fija": "img/p04_maestras.jpg",
+   "serie": "por_que_elegirnos"
+  },
+  {
+   "fecha": "2026-12-06",
    "hora": "20",
    "tipo": "video",
    "fuente": "repo",
    "archivo": "video/equipo.mp4",
    "nota": "equipo",
    "imagen_fija": "img/equipo.jpg"
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "10",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p05_piso.mp4",
+   "nota": "p05_piso",
+   "imagen_fija": "img/p05_piso.jpg",
+   "serie": "por_que_elegirnos"
   },
   {
    "fecha": "2026-12-07",
@@ -211,12 +268,32 @@
   },
   {
    "fecha": "2026-12-07",
+   "hora": "17",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p06_linoleo.mp4",
+   "nota": "p06_linoleo",
+   "imagen_fija": "img/p06_linoleo.jpg",
+   "serie": "por_que_elegirnos"
+  },
+  {
+   "fecha": "2026-12-07",
    "hora": "20",
    "tipo": "video",
    "fuente": "repo",
    "archivo": "video/velitas.mp4",
    "nota": "velitas",
    "imagen_fija": "img/velitas.jpg"
+  },
+  {
+   "fecha": "2026-12-08",
+   "hora": "10",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p07_climatizado.mp4",
+   "nota": "p07_climatizado",
+   "imagen_fija": "img/p07_climatizado.jpg",
+   "serie": "por_que_elegirnos"
   },
   {
    "fecha": "2026-12-08",
@@ -229,12 +306,32 @@
   },
   {
    "fecha": "2026-12-08",
+   "hora": "17",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p08_grupos.mp4",
+   "nota": "p08_grupos",
+   "imagen_fija": "img/p08_grupos.jpg",
+   "serie": "por_que_elegirnos"
+  },
+  {
+   "fecha": "2026-12-08",
    "hora": "20",
    "tipo": "video",
    "fuente": "repo",
    "archivo": "video/dic_portdebras.mp4",
    "nota": "dic_portdebras",
    "imagen_fija": "img/dic_portdebras.jpg"
+  },
+  {
+   "fecha": "2026-12-09",
+   "hora": "10",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p09_papas.mp4",
+   "nota": "p09_papas",
+   "imagen_fija": "img/p09_papas.jpg",
+   "serie": "por_que_elegirnos"
   },
   {
    "fecha": "2026-12-09",
@@ -247,12 +344,32 @@
   },
   {
    "fecha": "2026-12-09",
+   "hora": "17",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p10_privadas.mp4",
+   "nota": "p10_privadas",
+   "imagen_fija": "img/p10_privadas.jpg",
+   "serie": "por_que_elegirnos"
+  },
+  {
+   "fecha": "2026-12-09",
    "hora": "20",
    "tipo": "video",
    "fuente": "instagram",
    "ig_media_id": "18116264785967999",
    "permalink": "https://www.instagram.com/reel/DclzMjzhlvb/",
    "nota": "🩰✨ Un moño de ballet es mucho más que un peinado: representa disciplina, cuidado, presenta"
+  },
+  {
+   "fecha": "2026-12-10",
+   "hora": "10",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p11_limpieza.mp4",
+   "nota": "p11_limpieza",
+   "imagen_fija": "img/p11_limpieza.jpg",
+   "serie": "por_que_elegirnos"
   },
   {
    "fecha": "2026-12-10",
@@ -265,12 +382,32 @@
   },
   {
    "fecha": "2026-12-10",
+   "hora": "17",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p12_boutique.mp4",
+   "nota": "p12_boutique",
+   "imagen_fija": "img/p12_boutique.jpg",
+   "serie": "por_que_elegirnos"
+  },
+  {
+   "fecha": "2026-12-10",
    "hora": "20",
    "tipo": "video",
    "fuente": "repo",
    "archivo": "video/poderosa.mp4",
    "nota": "poderosa",
    "imagen_fija": "img/poderosa.jpg"
+  },
+  {
+   "fecha": "2026-12-11",
+   "hora": "10",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p13_escenario.mp4",
+   "nota": "p13_escenario",
+   "imagen_fija": "img/p13_escenario.jpg",
+   "serie": "por_que_elegirnos"
   },
   {
    "fecha": "2026-12-11",
@@ -283,12 +420,32 @@
   },
   {
    "fecha": "2026-12-11",
+   "hora": "17",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p52_wonka.mp4",
+   "nota": "p52_wonka",
+   "imagen_fija": "img/p52_wonka.jpg",
+   "serie": "por_que_elegirnos"
+  },
+  {
+   "fecha": "2026-12-11",
    "hora": "20",
    "tipo": "video",
    "fuente": "repo",
    "archivo": "video/bola_navidad.mp4",
    "nota": "bola_navidad",
    "imagen_fija": "img/bola_navidad.jpg"
+  },
+  {
+   "fecha": "2026-12-12",
+   "hora": "10",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p15_edades.mp4",
+   "nota": "p15_edades",
+   "imagen_fija": "img/p15_edades.jpg",
+   "serie": "por_que_elegirnos"
   },
   {
    "fecha": "2026-12-12",
@@ -301,12 +458,32 @@
   },
   {
    "fecha": "2026-12-12",
+   "hora": "17",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p16_seguras.mp4",
+   "nota": "p16_seguras",
+   "imagen_fija": "img/p16_seguras.jpg",
+   "serie": "por_que_elegirnos"
+  },
+  {
+   "fecha": "2026-12-12",
    "hora": "20",
    "tipo": "video",
    "fuente": "repo",
    "archivo": "video/velas_gala.mp4",
    "nota": "velas_gala",
    "imagen_fija": "img/velas_gala.jpg"
+  },
+  {
+   "fecha": "2026-12-13",
+   "hora": "10",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p17_social.mp4",
+   "nota": "p17_social",
+   "imagen_fija": "img/p17_social.jpg",
+   "serie": "por_que_elegirnos"
   },
   {
    "fecha": "2026-12-13",
@@ -319,12 +496,32 @@
   },
   {
    "fecha": "2026-12-13",
+   "hora": "17",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p18_festival.mp4",
+   "nota": "p18_festival",
+   "imagen_fija": "img/p18_festival.jpg",
+   "serie": "por_que_elegirnos"
+  },
+  {
+   "fecha": "2026-12-13",
    "hora": "20",
    "tipo": "video",
    "fuente": "instagram",
    "ig_media_id": "18202714324318650",
    "permalink": "https://www.instagram.com/reel/Dbi6StPMUNg/",
    "nota": "Hay sueños que empiezan con un primer paso… y otros que comienzan con una clase de ballet."
+  },
+  {
+   "fecha": "2026-12-14",
+   "hora": "10",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p19_convenios.mp4",
+   "nota": "p19_convenios",
+   "imagen_fija": "img/p19_convenios.jpg",
+   "serie": "por_que_elegirnos"
   },
   {
    "fecha": "2026-12-14",
@@ -337,12 +534,32 @@
   },
   {
    "fecha": "2026-12-14",
+   "hora": "17",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p20_teatros.mp4",
+   "nota": "p20_teatros",
+   "imagen_fija": "img/p20_teatros.jpg",
+   "serie": "por_que_elegirnos"
+  },
+  {
+   "fecha": "2026-12-14",
    "hora": "20",
    "tipo": "video",
    "fuente": "instagram",
    "ig_media_id": "18137394079564846",
    "permalink": "https://www.instagram.com/reel/DbYtNPqsTsC/",
    "nota": "ELLA ES ROSARIO"
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "10",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p21_director.mp4",
+   "nota": "p21_director",
+   "imagen_fija": "img/p21_director.jpg",
+   "serie": "por_que_elegirnos"
   },
   {
    "fecha": "2026-12-15",
@@ -355,12 +572,32 @@
   },
   {
    "fecha": "2026-12-15",
+   "hora": "17",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p22_numeros.mp4",
+   "nota": "p22_numeros",
+   "imagen_fija": "img/p22_numeros.jpg",
+   "serie": "por_que_elegirnos"
+  },
+  {
+   "fecha": "2026-12-15",
    "hora": "20",
    "tipo": "video",
    "fuente": "instagram",
    "ig_media_id": "18072481045698560",
    "permalink": "https://www.instagram.com/reel/DG6Xc8MPpTJ/",
    "nota": "Nuestro programa de ballet en el Hogar de Paso Santa Rosa de Lima es una iniciativa de lab"
+  },
+  {
+   "fecha": "2026-12-16",
+   "hora": "10",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p23_pequenas.mp4",
+   "nota": "p23_pequenas",
+   "imagen_fija": "img/p23_pequenas.jpg",
+   "serie": "por_que_elegirnos"
   },
   {
    "fecha": "2026-12-16",
@@ -373,12 +610,32 @@
   },
   {
    "fecha": "2026-12-16",
+   "hora": "17",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p24_bases.mp4",
+   "nota": "p24_bases",
+   "imagen_fija": "img/p24_bases.jpg",
+   "serie": "por_que_elegirnos"
+  },
+  {
+   "fecha": "2026-12-16",
    "hora": "20",
    "tipo": "video",
    "fuente": "repo",
    "archivo": "video/dic_arabesque.mp4",
    "nota": "dic_arabesque",
    "imagen_fija": "img/dic_arabesque.jpg"
+  },
+  {
+   "fecha": "2026-12-17",
+   "hora": "10",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p25_grandes.mp4",
+   "nota": "p25_grandes",
+   "imagen_fija": "img/p25_grandes.jpg",
+   "serie": "por_que_elegirnos"
   },
   {
    "fecha": "2026-12-17",
@@ -391,12 +648,32 @@
   },
   {
    "fecha": "2026-12-17",
+   "hora": "17",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p26_juvenil.mp4",
+   "nota": "p26_juvenil",
+   "imagen_fija": "img/p26_juvenil.jpg",
+   "serie": "por_que_elegirnos"
+  },
+  {
+   "fecha": "2026-12-17",
    "hora": "20",
    "tipo": "video",
    "fuente": "instagram",
    "ig_media_id": "18033431087190091",
    "permalink": "https://www.instagram.com/reel/DAW6a7POFTJ/",
    "nota": "Porque no todo el ballet es perfecto. Un poco de los bloopers de nuestros bailarines juven"
+  },
+  {
+   "fecha": "2026-12-18",
+   "hora": "10",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p27_ninos.mp4",
+   "nota": "p27_ninos",
+   "imagen_fija": "img/p27_ninos.jpg",
+   "serie": "por_que_elegirnos"
   },
   {
    "fecha": "2026-12-18",
@@ -409,12 +686,32 @@
   },
   {
    "fecha": "2026-12-18",
+   "hora": "17",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p28_clase.mp4",
+   "nota": "p28_clase",
+   "imagen_fija": "img/p28_clase.jpg",
+   "serie": "por_que_elegirnos"
+  },
+  {
+   "fecha": "2026-12-18",
    "hora": "20",
    "tipo": "video",
    "fuente": "instagram",
    "ig_media_id": "18450747499184287",
    "permalink": "https://www.instagram.com/reel/DaA8Eh7h4mG/",
    "nota": "¡Pequeños pasos, grandes recuerdos! ✨🩰"
+  },
+  {
+   "fecha": "2026-12-19",
+   "hora": "10",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p29_vida.mp4",
+   "nota": "p29_vida",
+   "imagen_fija": "img/p29_vida.jpg",
+   "serie": "por_que_elegirnos"
   },
   {
    "fecha": "2026-12-19",
@@ -427,12 +724,32 @@
   },
   {
    "fecha": "2026-12-19",
+   "hora": "17",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p30_noseTocan.mp4",
+   "nota": "p30_noseTocan",
+   "imagen_fija": "img/p30_noseTocan.jpg",
+   "serie": "por_que_elegirnos"
+  },
+  {
+   "fecha": "2026-12-19",
    "hora": "20",
    "tipo": "video",
    "fuente": "repo",
    "archivo": "video/horarios.mp4",
    "nota": "horarios",
    "imagen_fija": "img/horarios.jpg"
+  },
+  {
+   "fecha": "2026-12-20",
+   "hora": "10",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p31_comuna.mp4",
+   "nota": "p31_comuna",
+   "imagen_fija": "img/p31_comuna.jpg",
+   "serie": "por_que_elegirnos"
   },
   {
    "fecha": "2026-12-20",
@@ -445,12 +762,32 @@
   },
   {
    "fecha": "2026-12-20",
+   "hora": "17",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p32_paraTodos.mp4",
+   "nota": "p32_paraTodos",
+   "imagen_fija": "img/p32_paraTodos.jpg",
+   "serie": "por_que_elegirnos"
+  },
+  {
+   "fecha": "2026-12-20",
    "hora": "20",
    "tipo": "video",
    "fuente": "instagram",
    "ig_media_id": "18130810036492499",
    "permalink": "https://www.instagram.com/reel/DXXEqkqpHEQ/",
    "nota": "Hay momentos que van más allá de una clase… 💛"
+  },
+  {
+   "fecha": "2026-12-21",
+   "hora": "10",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p33_reyRaton.mp4",
+   "nota": "p33_reyRaton",
+   "imagen_fija": "img/p33_reyRaton.jpg",
+   "serie": "por_que_elegirnos"
   },
   {
    "fecha": "2026-12-21",
@@ -463,12 +800,32 @@
   },
   {
    "fecha": "2026-12-21",
+   "hora": "17",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p34_personaje.mp4",
+   "nota": "p34_personaje",
+   "imagen_fija": "img/p34_personaje.jpg",
+   "serie": "por_que_elegirnos"
+  },
+  {
+   "fecha": "2026-12-21",
    "hora": "20",
    "tipo": "video",
    "fuente": "repo",
    "archivo": "video/grupos_edad.mp4",
    "nota": "grupos_edad",
    "imagen_fija": "img/grupos_edad.jpg"
+  },
+  {
+   "fecha": "2026-12-22",
+   "hora": "10",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p35_salonEscenario.mp4",
+   "nota": "p35_salonEscenario",
+   "imagen_fija": "img/p35_salonEscenario.jpg",
+   "serie": "por_que_elegirnos"
   },
   {
    "fecha": "2026-12-22",
@@ -481,12 +838,32 @@
   },
   {
    "fecha": "2026-12-22",
+   "hora": "17",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p36_barranquilla.mp4",
+   "nota": "p36_barranquilla",
+   "imagen_fija": "img/p36_barranquilla.jpg",
+   "serie": "por_que_elegirnos"
+  },
+  {
+   "fecha": "2026-12-22",
    "hora": "20",
    "tipo": "video",
    "fuente": "instagram",
    "ig_media_id": "18037205048740342",
    "permalink": "https://www.instagram.com/reel/DUToIRNAb9m/",
    "nota": "🌟 ¡Bienvenidos al mágico mundo del Baby Ballet! 🌟"
+  },
+  {
+   "fecha": "2026-12-23",
+   "hora": "10",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p37_sede.mp4",
+   "nota": "p37_sede",
+   "imagen_fija": "img/p37_sede.jpg",
+   "serie": "por_que_elegirnos"
   },
   {
    "fecha": "2026-12-23",
@@ -499,12 +876,32 @@
   },
   {
    "fecha": "2026-12-23",
+   "hora": "17",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p38_televisores.mp4",
+   "nota": "p38_televisores",
+   "imagen_fija": "img/p38_televisores.jpg",
+   "serie": "por_que_elegirnos"
+  },
+  {
+   "fecha": "2026-12-23",
    "hora": "20",
    "tipo": "video",
    "fuente": "instagram",
    "ig_media_id": "18170585872354168",
    "permalink": "https://www.instagram.com/reel/DUPEe_okqUy/",
    "nota": "🌟 ¡Haz que tus sueños de danza cobren vida! 🌟"
+  },
+  {
+   "fecha": "2026-12-24",
+   "hora": "10",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p39_postura.mp4",
+   "nota": "p39_postura",
+   "imagen_fija": "img/p39_postura.jpg",
+   "serie": "por_que_elegirnos"
   },
   {
    "fecha": "2026-12-24",
@@ -517,12 +914,32 @@
   },
   {
    "fecha": "2026-12-24",
+   "hora": "17",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p40_vaganova2.mp4",
+   "nota": "p40_vaganova2",
+   "imagen_fija": "img/p40_vaganova2.jpg",
+   "serie": "por_que_elegirnos"
+  },
+  {
+   "fecha": "2026-12-24",
    "hora": "20",
    "tipo": "video",
    "fuente": "repo",
    "archivo": "video/nochebuena.mp4",
    "nota": "nochebuena",
    "imagen_fija": "img/nochebuena.jpg"
+  },
+  {
+   "fecha": "2026-12-25",
+   "hora": "10",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p41_bebes.mp4",
+   "nota": "p41_bebes",
+   "imagen_fija": "img/p41_bebes.jpg",
+   "serie": "por_que_elegirnos"
   },
   {
    "fecha": "2026-12-25",
@@ -535,12 +952,32 @@
   },
   {
    "fecha": "2026-12-25",
+   "hora": "17",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p42_checklist.mp4",
+   "nota": "p42_checklist",
+   "imagen_fija": "img/p42_checklist.jpg",
+   "serie": "por_que_elegirnos"
+  },
+  {
+   "fecha": "2026-12-25",
    "hora": "20",
    "tipo": "video",
    "fuente": "repo",
    "archivo": "video/futuros.mp4",
    "nota": "futuros",
    "imagen_fija": "img/futuros.jpg"
+  },
+  {
+   "fecha": "2026-12-26",
+   "hora": "10",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p43_preguntas.mp4",
+   "nota": "p43_preguntas",
+   "imagen_fija": "img/p43_preguntas.jpg",
+   "serie": "por_que_elegirnos"
   },
   {
    "fecha": "2026-12-26",
@@ -553,12 +990,32 @@
   },
   {
    "fecha": "2026-12-26",
+   "hora": "17",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p44_mitoTarde.mp4",
+   "nota": "p44_mitoTarde",
+   "imagen_fija": "img/p44_mitoTarde.jpg",
+   "serie": "por_que_elegirnos"
+  },
+  {
+   "fecha": "2026-12-26",
    "hora": "20",
    "tipo": "video",
    "fuente": "instagram",
    "ig_media_id": "18036058070152347",
    "permalink": "https://www.instagram.com/reel/C_QL7rWObzN/",
    "nota": "🎭✨ ¡Hola a todos! Soy Isabela Martínez y quiero compartir con ustedes mi pasión por el bal"
+  },
+  {
+   "fecha": "2026-12-27",
+   "hora": "10",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p45_mitoBonito.mp4",
+   "nota": "p45_mitoBonito",
+   "imagen_fija": "img/p45_mitoBonito.jpg",
+   "serie": "por_que_elegirnos"
   },
   {
    "fecha": "2026-12-27",
@@ -571,12 +1028,32 @@
   },
   {
    "fecha": "2026-12-27",
+   "hora": "17",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p46_mitoLejos.mp4",
+   "nota": "p46_mitoLejos",
+   "imagen_fija": "img/p46_mitoLejos.jpg",
+   "serie": "por_que_elegirnos"
+  },
+  {
+   "fecha": "2026-12-27",
    "hora": "20",
    "tipo": "video",
    "fuente": "repo",
    "archivo": "video/matro_ballet.mp4",
    "nota": "matro_ballet",
    "imagen_fija": "img/matro_ballet.jpg"
+  },
+  {
+   "fecha": "2026-12-28",
+   "hora": "10",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p47_citaMauricio.mp4",
+   "nota": "p47_citaMauricio",
+   "imagen_fija": "img/p47_citaMauricio.jpg",
+   "serie": "por_que_elegirnos"
   },
   {
    "fecha": "2026-12-28",
@@ -589,12 +1066,32 @@
   },
   {
    "fecha": "2026-12-28",
+   "hora": "17",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p48_citaCarlos.mp4",
+   "nota": "p48_citaCarlos",
+   "imagen_fija": "img/p48_citaCarlos.jpg",
+   "serie": "por_que_elegirnos"
+  },
+  {
+   "fecha": "2026-12-28",
    "hora": "20",
    "tipo": "video",
    "fuente": "instagram",
    "ig_media_id": "17880283827052869",
    "permalink": "https://www.instagram.com/reel/C-38jxjuTIO/",
    "nota": "🌟✨ ¡Descubre la magia 🪄 del ballet 🩰 en la Fundación Ballet de Cúcuta! 🎭💖"
+  },
+  {
+   "fecha": "2026-12-29",
+   "hora": "10",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p49_alicia.mp4",
+   "nota": "p49_alicia",
+   "imagen_fija": "img/p49_alicia.jpg",
+   "serie": "por_que_elegirnos"
   },
   {
    "fecha": "2026-12-29",
@@ -607,12 +1104,32 @@
   },
   {
    "fecha": "2026-12-29",
+   "hora": "17",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p50_cenicienta.mp4",
+   "nota": "p50_cenicienta",
+   "imagen_fija": "img/p50_cenicienta.jpg",
+   "serie": "por_que_elegirnos"
+  },
+  {
+   "fecha": "2026-12-29",
    "hora": "20",
    "tipo": "video",
    "fuente": "instagram",
    "ig_media_id": "18279732604225964",
    "permalink": "https://www.instagram.com/reel/C-1dg6QODSJ/",
    "nota": "🌟✨ ¡Descubre el poder del ballet en la Fundación Ballet de Cúcuta! 🎭💖"
+  },
+  {
+   "fecha": "2026-12-30",
+   "hora": "10",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p51_encanto.mp4",
+   "nota": "p51_encanto",
+   "imagen_fija": "img/p51_encanto.jpg",
+   "serie": "por_que_elegirnos"
   },
   {
    "fecha": "2026-12-30",
@@ -625,12 +1142,32 @@
   },
   {
    "fecha": "2026-12-30",
+   "hora": "17",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p14_vestuario.mp4",
+   "nota": "p14_vestuario",
+   "imagen_fija": "img/p14_vestuario.jpg",
+   "serie": "por_que_elegirnos"
+  },
+  {
+   "fecha": "2026-12-30",
    "hora": "20",
    "tipo": "video",
    "fuente": "repo",
    "archivo": "video/adultos.mp4",
    "nota": "adultos",
    "imagen_fija": "img/adultos.jpg"
+  },
+  {
+   "fecha": "2026-12-31",
+   "hora": "10",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p53_mj.mp4",
+   "nota": "p53_mj",
+   "imagen_fija": "img/p53_mj.jpg",
+   "serie": "por_que_elegirnos"
   },
   {
    "fecha": "2026-12-31",
@@ -643,12 +1180,32 @@
   },
   {
    "fecha": "2026-12-31",
+   "hora": "17",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p54_reyLeon.mp4",
+   "nota": "p54_reyLeon",
+   "imagen_fija": "img/p54_reyLeon.jpg",
+   "serie": "por_que_elegirnos"
+  },
+  {
+   "fecha": "2026-12-31",
    "hora": "20",
    "tipo": "video",
    "fuente": "instagram",
    "ig_media_id": "18449987281050258",
    "permalink": "https://www.instagram.com/reel/C9_AH_9O0J9/",
    "nota": "—"
+  },
+  {
+   "fecha": "2027-01-01",
+   "hora": "10",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p55_hada.mp4",
+   "nota": "p55_hada",
+   "imagen_fija": "img/p55_hada.jpg",
+   "serie": "por_que_elegirnos"
   },
   {
    "fecha": "2027-01-01",
@@ -661,12 +1218,32 @@
   },
   {
    "fecha": "2027-01-01",
+   "hora": "17",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p56_solista.mp4",
+   "nota": "p56_solista",
+   "imagen_fija": "img/p56_solista.jpg",
+   "serie": "por_que_elegirnos"
+  },
+  {
+   "fecha": "2027-01-01",
    "hora": "20",
    "tipo": "video",
    "fuente": "instagram",
    "ig_media_id": "18193881301294835",
    "permalink": "https://www.instagram.com/reel/C9lJAwEuML_/",
    "nota": "#TBT"
+  },
+  {
+   "fecha": "2027-01-02",
+   "hora": "10",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p57_soldados.mp4",
+   "nota": "p57_soldados",
+   "imagen_fija": "img/p57_soldados.jpg",
+   "serie": "por_que_elegirnos"
   },
   {
    "fecha": "2027-01-02",
@@ -679,6 +1256,16 @@
   },
   {
    "fecha": "2027-01-02",
+   "hora": "17",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p58_cupo2027.mp4",
+   "nota": "p58_cupo2027",
+   "imagen_fija": "img/p58_cupo2027.jpg",
+   "serie": "por_que_elegirnos"
+  },
+  {
+   "fecha": "2027-01-02",
    "hora": "20",
    "tipo": "video",
    "fuente": "repo",
@@ -688,12 +1275,32 @@
   },
   {
    "fecha": "2027-01-03",
+   "hora": "10",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p59_enero.mp4",
+   "nota": "p59_enero",
+   "imagen_fija": "img/p59_enero.jpg",
+   "serie": "por_que_elegirnos"
+  },
+  {
+   "fecha": "2027-01-03",
    "hora": "13",
    "tipo": "video",
    "fuente": "instagram",
    "ig_media_id": "18016991696237635",
    "permalink": "https://www.instagram.com/reel/C-wcZF3u29a/",
    "nota": "Hoy, estamos emocionados de compartir un momento especial con todos ustedes. ,Tuvimos el h"
+  },
+  {
+   "fecha": "2027-01-03",
+   "hora": "17",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p60_elegirnos.mp4",
+   "nota": "p60_elegirnos",
+   "imagen_fija": "img/p60_elegirnos.jpg",
+   "serie": "por_que_elegirnos"
   }
  ]
 }
