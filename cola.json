@@ -159,8 +159,10 @@
    "fecha": "2026-12-04",
    "hora": "17",
    "tipo": "video",
-   "fuente": "pendiente",
-   "nota": "Reservado: video de cierre total de El Rey Ratón (lo envía la Fundación). Mientras siga \"pendiente\", NO se publica nada en este turno."
+   "fuente": "repo",
+   "archivo": "video/cierre_rey_raton.mp4",
+   "nota": "cierre_rey_raton",
+   "imagen_fija": "img/cierre_rey_raton.jpg"
   },
   {
    "fecha": "2026-12-04",
