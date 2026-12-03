@@ -120,15 +120,6 @@
    "nota": "🩰✨ Cada pequeño paso es el comienzo de un gran sueño. 💕"
   },
   {
-   "fecha": "2026-12-02",
-   "hora": "20",
-   "tipo": "video",
-   "fuente": "repo",
-   "archivo": "video/mascara.mp4",
-   "nota": "mascara",
-   "imagen_fija": "img/mascara.jpg"
-  },
-  {
    "fecha": "2026-12-03",
    "hora": "13",
    "tipo": "video",
@@ -1303,6 +1294,15 @@
    "nota": "p60_elegirnos",
    "imagen_fija": "img/p60_elegirnos.jpg",
    "serie": "por_que_elegirnos"
+  },
+  {
+   "fecha": "2027-01-03",
+   "hora": "20",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/mascara.mp4",
+   "nota": "mascara (reprogramada: no salió el 2 dic 8 pm)",
+   "imagen_fija": "img/mascara.jpg"
   }
  ]
 }
