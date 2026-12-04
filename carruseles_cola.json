@@ -37,7 +37,19 @@
     "historias_carrusel/c02_diapositivas/07.jpg",
     "historias_carrusel/c02_diapositivas/08.jpg",
     "historias_carrusel/c02_diapositivas/09.jpg"
-   ]
+   ],
+   "videos": [
+    "historias_carrusel/c02_diapositivas/01.mp4",
+    "historias_carrusel/c02_diapositivas/02.mp4",
+    "historias_carrusel/c02_diapositivas/03.mp4",
+    "historias_carrusel/c02_diapositivas/04.mp4",
+    "historias_carrusel/c02_diapositivas/05.mp4",
+    "historias_carrusel/c02_diapositivas/06.mp4",
+    "historias_carrusel/c02_diapositivas/07.mp4",
+    "historias_carrusel/c02_diapositivas/08.mp4",
+    "historias_carrusel/c02_diapositivas/09.mp4"
+   ],
+   "musica": "propia (trabajo/recordar/videos_historias_carrusel.py)"
   },
   {
    "fecha": "2026-12-09",
@@ -73,7 +85,18 @@
     "historias_carrusel/c06_cianotipia/06.jpg",
     "historias_carrusel/c06_cianotipia/07.jpg",
     "historias_carrusel/c06_cianotipia/08.jpg"
-   ]
+   ],
+   "videos": [
+    "historias_carrusel/c06_cianotipia/01.mp4",
+    "historias_carrusel/c06_cianotipia/02.mp4",
+    "historias_carrusel/c06_cianotipia/03.mp4",
+    "historias_carrusel/c06_cianotipia/04.mp4",
+    "historias_carrusel/c06_cianotipia/05.mp4",
+    "historias_carrusel/c06_cianotipia/06.mp4",
+    "historias_carrusel/c06_cianotipia/07.mp4",
+    "historias_carrusel/c06_cianotipia/08.mp4"
+   ],
+   "musica": "propia (trabajo/recordar/videos_historias_carrusel.py)"
   },
   {
    "fecha": "2026-12-11",
@@ -111,7 +134,19 @@
     "historias_carrusel/c03_empanado/07.jpg",
     "historias_carrusel/c03_empanado/08.jpg",
     "historias_carrusel/c03_empanado/09.jpg"
-   ]
+   ],
+   "videos": [
+    "historias_carrusel/c03_empanado/01.mp4",
+    "historias_carrusel/c03_empanado/02.mp4",
+    "historias_carrusel/c03_empanado/03.mp4",
+    "historias_carrusel/c03_empanado/04.mp4",
+    "historias_carrusel/c03_empanado/05.mp4",
+    "historias_carrusel/c03_empanado/06.mp4",
+    "historias_carrusel/c03_empanado/07.mp4",
+    "historias_carrusel/c03_empanado/08.mp4",
+    "historias_carrusel/c03_empanado/09.mp4"
+   ],
+   "musica": "propia (trabajo/recordar/videos_historias_carrusel.py)"
   },
   {
    "fecha": "2026-12-13",
@@ -146,7 +181,17 @@
     "historias_carrusel/c08_recortes/05.jpg",
     "historias_carrusel/c08_recortes/06.jpg",
     "historias_carrusel/c08_recortes/07.jpg"
-   ]
+   ],
+   "videos": [
+    "historias_carrusel/c08_recortes/01.mp4",
+    "historias_carrusel/c08_recortes/02.mp4",
+    "historias_carrusel/c08_recortes/03.mp4",
+    "historias_carrusel/c08_recortes/04.mp4",
+    "historias_carrusel/c08_recortes/05.mp4",
+    "historias_carrusel/c08_recortes/06.mp4",
+    "historias_carrusel/c08_recortes/07.mp4"
+   ],
+   "musica": "propia (trabajo/recordar/videos_historias_carrusel.py)"
   }
  ]
 }
