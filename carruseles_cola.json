@@ -71,6 +71,36 @@
    "caption": "🎞️ Revelado: 36 cuadros de una tarde de noviembre en el teatro. Vuelo, alma, giro, viento, libertad… Lo que se baila, se queda 🤍\n\n¿Estuviste esa tarde en el teatro? Cuéntanos en los comentarios 👇\n\n🩰 Inscripciones 2027 abiertas\n📲 WhatsApp +57 324 379 6928\n🌐 fundacionballetcucuta.com\n\n#ballet #cucuta #danza #balletclasico #teatro #recordaresvivir"
   },
   {
+   "fecha": "2026-12-09",
+   "hora": "15",
+   "tipo": "historias",
+   "carpeta": "historias_carrusel/h01_camerino_rey_leon",
+   "nota": "h01_camerino_rey_leon",
+   "imagenes": [
+    "historias_carrusel/h01_camerino_rey_leon/01.jpg",
+    "historias_carrusel/h01_camerino_rey_leon/02.jpg",
+    "historias_carrusel/h01_camerino_rey_leon/03.jpg",
+    "historias_carrusel/h01_camerino_rey_leon/04.jpg",
+    "historias_carrusel/h01_camerino_rey_leon/05.jpg",
+    "historias_carrusel/h01_camerino_rey_leon/06.jpg",
+    "historias_carrusel/h01_camerino_rey_leon/07.jpg",
+    "historias_carrusel/h01_camerino_rey_leon/08.jpg",
+    "historias_carrusel/h01_camerino_rey_leon/09.jpg"
+   ],
+   "videos": [
+    "historias_carrusel/h01_camerino_rey_leon/01.mp4",
+    "historias_carrusel/h01_camerino_rey_leon/02.mp4",
+    "historias_carrusel/h01_camerino_rey_leon/03.mp4",
+    "historias_carrusel/h01_camerino_rey_leon/04.mp4",
+    "historias_carrusel/h01_camerino_rey_leon/05.mp4",
+    "historias_carrusel/h01_camerino_rey_leon/06.mp4",
+    "historias_carrusel/h01_camerino_rey_leon/07.mp4",
+    "historias_carrusel/h01_camerino_rey_leon/08.mp4",
+    "historias_carrusel/h01_camerino_rey_leon/09.mp4"
+   ],
+   "musica": "propia (trabajo/recordar/videos_historias_carrusel.py)"
+  },
+  {
    "fecha": "2026-12-10",
    "hora": "15",
    "tipo": "historias",
@@ -117,6 +147,48 @@
     "carruseles/c05_contactos/10.jpg"
    ],
    "caption": "📸 Una función, rollo por rollo. En escena, entra, ritmo, chispa, estilo, aire… ¡bravo! Repasamos la hoja de contactos y descubrimos que todas son la mejor toma 🎬\n\n🩰 Inscripciones 2027 abiertas\n📲 WhatsApp +57 324 379 6928\n🌐 fundacionballetcucuta.com\n\n#ballet #cucuta #danza #balletinfantil #teatro #recordaresvivir"
+  },
+  {
+   "fecha": "2026-12-11",
+   "hora": "15",
+   "tipo": "historias",
+   "carpeta": "historias_carrusel/h02_homenaje_folclor",
+   "nota": "h02_homenaje_folclor",
+   "imagenes": [
+    "historias_carrusel/h02_homenaje_folclor/01.jpg",
+    "historias_carrusel/h02_homenaje_folclor/02.jpg",
+    "historias_carrusel/h02_homenaje_folclor/03.jpg",
+    "historias_carrusel/h02_homenaje_folclor/04.jpg",
+    "historias_carrusel/h02_homenaje_folclor/05.jpg",
+    "historias_carrusel/h02_homenaje_folclor/06.jpg",
+    "historias_carrusel/h02_homenaje_folclor/07.jpg",
+    "historias_carrusel/h02_homenaje_folclor/08.jpg",
+    "historias_carrusel/h02_homenaje_folclor/09.jpg",
+    "historias_carrusel/h02_homenaje_folclor/10.jpg",
+    "historias_carrusel/h02_homenaje_folclor/11.jpg",
+    "historias_carrusel/h02_homenaje_folclor/12.jpg",
+    "historias_carrusel/h02_homenaje_folclor/13.jpg",
+    "historias_carrusel/h02_homenaje_folclor/14.jpg",
+    "historias_carrusel/h02_homenaje_folclor/15.jpg"
+   ],
+   "videos": [
+    "historias_carrusel/h02_homenaje_folclor/01.mp4",
+    "historias_carrusel/h02_homenaje_folclor/02.mp4",
+    "historias_carrusel/h02_homenaje_folclor/03.mp4",
+    "historias_carrusel/h02_homenaje_folclor/04.mp4",
+    "historias_carrusel/h02_homenaje_folclor/05.mp4",
+    "historias_carrusel/h02_homenaje_folclor/06.mp4",
+    "historias_carrusel/h02_homenaje_folclor/07.mp4",
+    "historias_carrusel/h02_homenaje_folclor/08.mp4",
+    "historias_carrusel/h02_homenaje_folclor/09.mp4",
+    "historias_carrusel/h02_homenaje_folclor/10.mp4",
+    "historias_carrusel/h02_homenaje_folclor/11.mp4",
+    "historias_carrusel/h02_homenaje_folclor/12.mp4",
+    "historias_carrusel/h02_homenaje_folclor/13.mp4",
+    "historias_carrusel/h02_homenaje_folclor/14.mp4",
+    "historias_carrusel/h02_homenaje_folclor/15.mp4"
+   ],
+   "musica": "propia (trabajo/recordar/videos_historias_carrusel.py)"
   },
   {
    "fecha": "2026-12-12",
@@ -168,6 +240,42 @@
    "caption": "💌 Correo de una tarde de teatro. Saludos desde el escenario, con todo el corazón: pequeñas y valientes, vestidos que giran, brazos al cielo.\n\nQuerida familia: gracias por llenar el teatro aquella tarde. Cada aplauso nos sigue empujando al próximo escenario 🩰\n\n🩰 Inscripciones 2027 abiertas\n📲 WhatsApp +57 324 379 6928\n🌐 fundacionballetcucuta.com\n\n#ballet #cucuta #danza #balletinfantil #teatro #recordaresvivir"
   },
   {
+   "fecha": "2026-12-13",
+   "hora": "15",
+   "tipo": "historias",
+   "carpeta": "historias_carrusel/h03_pequenas_bailarinas",
+   "nota": "h03_pequenas_bailarinas",
+   "imagenes": [
+    "historias_carrusel/h03_pequenas_bailarinas/01.jpg",
+    "historias_carrusel/h03_pequenas_bailarinas/02.jpg",
+    "historias_carrusel/h03_pequenas_bailarinas/03.jpg",
+    "historias_carrusel/h03_pequenas_bailarinas/04.jpg",
+    "historias_carrusel/h03_pequenas_bailarinas/05.jpg",
+    "historias_carrusel/h03_pequenas_bailarinas/06.jpg",
+    "historias_carrusel/h03_pequenas_bailarinas/07.jpg",
+    "historias_carrusel/h03_pequenas_bailarinas/08.jpg",
+    "historias_carrusel/h03_pequenas_bailarinas/09.jpg",
+    "historias_carrusel/h03_pequenas_bailarinas/10.jpg",
+    "historias_carrusel/h03_pequenas_bailarinas/11.jpg",
+    "historias_carrusel/h03_pequenas_bailarinas/12.jpg"
+   ],
+   "videos": [
+    "historias_carrusel/h03_pequenas_bailarinas/01.mp4",
+    "historias_carrusel/h03_pequenas_bailarinas/02.mp4",
+    "historias_carrusel/h03_pequenas_bailarinas/03.mp4",
+    "historias_carrusel/h03_pequenas_bailarinas/04.mp4",
+    "historias_carrusel/h03_pequenas_bailarinas/05.mp4",
+    "historias_carrusel/h03_pequenas_bailarinas/06.mp4",
+    "historias_carrusel/h03_pequenas_bailarinas/07.mp4",
+    "historias_carrusel/h03_pequenas_bailarinas/08.mp4",
+    "historias_carrusel/h03_pequenas_bailarinas/09.mp4",
+    "historias_carrusel/h03_pequenas_bailarinas/10.mp4",
+    "historias_carrusel/h03_pequenas_bailarinas/11.mp4",
+    "historias_carrusel/h03_pequenas_bailarinas/12.mp4"
+   ],
+   "musica": "propia (trabajo/recordar/videos_historias_carrusel.py)"
+  },
+  {
    "fecha": "2026-12-14",
    "hora": "15",
    "tipo": "historias",
@@ -190,6 +298,48 @@
     "historias_carrusel/c08_recortes/05.mp4",
     "historias_carrusel/c08_recortes/06.mp4",
     "historias_carrusel/c08_recortes/07.mp4"
+   ],
+   "musica": "propia (trabajo/recordar/videos_historias_carrusel.py)"
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "15",
+   "tipo": "historias",
+   "carpeta": "historias_carrusel/h04_tangos_boleros",
+   "nota": "h04_tangos_boleros",
+   "imagenes": [
+    "historias_carrusel/h04_tangos_boleros/01.jpg",
+    "historias_carrusel/h04_tangos_boleros/02.jpg",
+    "historias_carrusel/h04_tangos_boleros/03.jpg",
+    "historias_carrusel/h04_tangos_boleros/04.jpg",
+    "historias_carrusel/h04_tangos_boleros/05.jpg",
+    "historias_carrusel/h04_tangos_boleros/06.jpg",
+    "historias_carrusel/h04_tangos_boleros/07.jpg",
+    "historias_carrusel/h04_tangos_boleros/08.jpg",
+    "historias_carrusel/h04_tangos_boleros/09.jpg",
+    "historias_carrusel/h04_tangos_boleros/10.jpg",
+    "historias_carrusel/h04_tangos_boleros/11.jpg",
+    "historias_carrusel/h04_tangos_boleros/12.jpg",
+    "historias_carrusel/h04_tangos_boleros/13.jpg",
+    "historias_carrusel/h04_tangos_boleros/14.jpg",
+    "historias_carrusel/h04_tangos_boleros/15.jpg"
+   ],
+   "videos": [
+    "historias_carrusel/h04_tangos_boleros/01.mp4",
+    "historias_carrusel/h04_tangos_boleros/02.mp4",
+    "historias_carrusel/h04_tangos_boleros/03.mp4",
+    "historias_carrusel/h04_tangos_boleros/04.mp4",
+    "historias_carrusel/h04_tangos_boleros/05.mp4",
+    "historias_carrusel/h04_tangos_boleros/06.mp4",
+    "historias_carrusel/h04_tangos_boleros/07.mp4",
+    "historias_carrusel/h04_tangos_boleros/08.mp4",
+    "historias_carrusel/h04_tangos_boleros/09.mp4",
+    "historias_carrusel/h04_tangos_boleros/10.mp4",
+    "historias_carrusel/h04_tangos_boleros/11.mp4",
+    "historias_carrusel/h04_tangos_boleros/12.mp4",
+    "historias_carrusel/h04_tangos_boleros/13.mp4",
+    "historias_carrusel/h04_tangos_boleros/14.mp4",
+    "historias_carrusel/h04_tangos_boleros/15.mp4"
    ],
    "musica": "propia (trabajo/recordar/videos_historias_carrusel.py)"
   }
