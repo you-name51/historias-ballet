@@ -1,6 +1,6 @@
 {
  "cuenta": "fundacionballetdecucuta",
- "hora_local": "10:00, 13:00, 17:00 y 20:00 America/Bogota (10 y 17 = serie ¿Por qué elegirnos?, desde el 5 dic 2026)",
+ "hora_local": "07:00, 10:00, 13:00, 17:00 y 20:00 America/Bogota (10 y 17 = serie ¿Por qué elegirnos?, desde el 5 dic 2026; 07 desde el 4 dic 2026)",
  "cola": [
   {
    "fecha": "2026-11-26",
@@ -139,6 +139,24 @@
   },
   {
    "fecha": "2026-12-04",
+   "hora": "07",
+   "tipo": "video",
+   "fuente": "instagram",
+   "ig_media_id": "18144775381500194",
+   "permalink": "https://www.instagram.com/reel/DXyuTjetUIa/",
+   "nota": "🔥 Esto no es solo baile… es nivel, disciplina y pasión real."
+  },
+  {
+   "fecha": "2026-12-04",
+   "hora": "10",
+   "tipo": "video",
+   "fuente": "instagram",
+   "ig_media_id": "17999441966646232",
+   "permalink": "https://www.instagram.com/reel/C-QXxm4uPIG/",
+   "nota": "🍫✨ ¡Revive la dulzura y la magia de “WONKA: Danzando en la Fábrica de Chocolates"
+  },
+  {
+   "fecha": "2026-12-04",
    "hora": "13",
    "tipo": "video",
    "fuente": "repo",
@@ -163,6 +181,15 @@
    "ig_media_id": "17879090853627636",
    "permalink": "https://www.instagram.com/reel/Ddd-C2sxJjW/",
    "nota": "🩰🤍 Hay etapas de sus vidas que pasan demasiado rápido… hagámoslas inolvidables."
+  },
+  {
+   "fecha": "2026-12-05",
+   "hora": "07",
+   "tipo": "video",
+   "fuente": "instagram",
+   "ig_media_id": "18636916855030604",
+   "permalink": "https://www.instagram.com/reel/DembaJSv2au/",
+   "nota": "🩰✨ ¡Un espacio diseñado para cuidar sus pasos e impulsar sus sueños!"
   },
   {
    "fecha": "2026-12-05",
@@ -204,6 +231,15 @@
   },
   {
    "fecha": "2026-12-06",
+   "hora": "07",
+   "tipo": "video",
+   "fuente": "instagram",
+   "ig_media_id": "18031456388812678",
+   "permalink": "https://www.instagram.com/reel/DY7ILwNuX9v/",
+   "nota": "🦁✨ Lo que verás en el escenario es magia…"
+  },
+  {
+   "fecha": "2026-12-06",
    "hora": "10",
    "tipo": "video",
    "fuente": "repo",
@@ -239,6 +275,15 @@
    "archivo": "video/equipo.mp4",
    "nota": "equipo",
    "imagen_fija": "img/equipo.jpg"
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "07",
+   "tipo": "video",
+   "fuente": "instagram",
+   "ig_media_id": "17966800899134106",
+   "permalink": "https://www.instagram.com/reel/DbJ1iNJibPY/",
+   "nota": "🩰 ¿Buscas una actividad que ayude a tu hijo a crecer con disciplina, seguridad y"
   },
   {
    "fecha": "2026-12-07",
@@ -280,6 +325,15 @@
   },
   {
    "fecha": "2026-12-08",
+   "hora": "07",
+   "tipo": "video",
+   "fuente": "instagram",
+   "ig_media_id": "18113941138670696",
+   "permalink": "https://www.instagram.com/reel/DWpwCF8to3v/",
+   "nota": "✨ Desde Cúcuta para el mundo…"
+  },
+  {
+   "fecha": "2026-12-08",
    "hora": "10",
    "tipo": "video",
    "fuente": "repo",
@@ -315,6 +369,15 @@
    "archivo": "video/dic_portdebras.mp4",
    "nota": "dic_portdebras",
    "imagen_fija": "img/dic_portdebras.jpg"
+  },
+  {
+   "fecha": "2026-12-09",
+   "hora": "07",
+   "tipo": "video",
+   "fuente": "instagram",
+   "ig_media_id": "18236533159321766",
+   "permalink": "https://www.instagram.com/reel/Det3Yq8O35t/",
+   "nota": "🩰✨ ¡Bailar mejor comienza por conocer tu cuerpo!"
   },
   {
    "fecha": "2026-12-09",
@@ -356,6 +419,15 @@
   },
   {
    "fecha": "2026-12-10",
+   "hora": "07",
+   "tipo": "video",
+   "fuente": "instagram",
+   "ig_media_id": "18231946363316584",
+   "permalink": "https://www.instagram.com/reel/DdT0nj4x_pr/",
+   "nota": "🩰✨ Los grandes sueños también comienzan con pequeños pasos."
+  },
+  {
+   "fecha": "2026-12-10",
    "hora": "10",
    "tipo": "video",
    "fuente": "repo",
@@ -391,6 +463,15 @@
    "archivo": "video/poderosa.mp4",
    "nota": "poderosa",
    "imagen_fija": "img/poderosa.jpg"
+  },
+  {
+   "fecha": "2026-12-11",
+   "hora": "07",
+   "tipo": "video",
+   "fuente": "instagram",
+   "ig_media_id": "18084283694629100",
+   "permalink": "https://www.instagram.com/reel/DXuTbIGDOOD/",
+   "nota": "Hay momentos que no se explican… se sienten. ✨"
   },
   {
    "fecha": "2026-12-11",
@@ -432,6 +513,15 @@
   },
   {
    "fecha": "2026-12-12",
+   "hora": "07",
+   "tipo": "video",
+   "fuente": "instagram",
+   "ig_media_id": "18137502448513667",
+   "permalink": "https://www.instagram.com/reel/DWnUKf1N_GE/",
+   "nota": "¿Tu hija es tímida o insegura? 💭"
+  },
+  {
+   "fecha": "2026-12-12",
    "hora": "10",
    "tipo": "video",
    "fuente": "repo",
@@ -467,6 +557,15 @@
    "archivo": "video/velas_gala.mp4",
    "nota": "velas_gala",
    "imagen_fija": "img/velas_gala.jpg"
+  },
+  {
+   "fecha": "2026-12-13",
+   "hora": "07",
+   "tipo": "video",
+   "fuente": "instagram",
+   "ig_media_id": "18096878462411601",
+   "permalink": "https://www.instagram.com/reel/DeUvouVJK9k/",
+   "nota": "🩰✨ WORK TOUR | FUNDACIÓN BALLET DE CÚCUTA ❤️"
   },
   {
    "fecha": "2026-12-13",
@@ -508,6 +607,15 @@
   },
   {
    "fecha": "2026-12-14",
+   "hora": "07",
+   "tipo": "video",
+   "fuente": "instagram",
+   "ig_media_id": "18043383728568906",
+   "permalink": "https://www.instagram.com/reel/DJoxv8nt82s/",
+   "nota": "¿Sabías que el ballet no solo es arte… también es disciplina, fuerza, expresión "
+  },
+  {
+   "fecha": "2026-12-14",
    "hora": "10",
    "tipo": "video",
    "fuente": "repo",
@@ -543,6 +651,15 @@
    "ig_media_id": "18137394079564846",
    "permalink": "https://www.instagram.com/reel/DbYtNPqsTsC/",
    "nota": "ELLA ES ROSARIO"
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "07",
+   "tipo": "video",
+   "fuente": "instagram",
+   "ig_media_id": "18108066676907997",
+   "permalink": "https://www.instagram.com/reel/DXuBEqgjHEF/",
+   "nota": "Un bolero… una historia… un sentimiento que se hizo danza. ✨"
   },
   {
    "fecha": "2026-12-15",
@@ -584,6 +701,15 @@
   },
   {
    "fecha": "2026-12-16",
+   "hora": "07",
+   "tipo": "video",
+   "fuente": "instagram",
+   "ig_media_id": "17912373642204837",
+   "permalink": "https://www.instagram.com/reel/DYssIphN1Xc/",
+   "nota": "Detrás de cada gran espectáculo… existen pequeños corazones soñando en grande. ✨"
+  },
+  {
+   "fecha": "2026-12-16",
    "hora": "10",
    "tipo": "video",
    "fuente": "repo",
@@ -619,6 +745,15 @@
    "archivo": "video/dic_arabesque.mp4",
    "nota": "dic_arabesque",
    "imagen_fija": "img/dic_arabesque.jpg"
+  },
+  {
+   "fecha": "2026-12-17",
+   "hora": "07",
+   "tipo": "video",
+   "fuente": "instagram",
+   "ig_media_id": "18071811857550100",
+   "permalink": "https://www.instagram.com/reel/DVg0MIEjsp5/",
+   "nota": "❤️Cuando el ballet 🩰 no tiene fronteras 🌍✨"
   },
   {
    "fecha": "2026-12-17",
@@ -660,6 +795,15 @@
   },
   {
    "fecha": "2026-12-18",
+   "hora": "07",
+   "tipo": "video",
+   "fuente": "instagram",
+   "ig_media_id": "18042273194241181",
+   "permalink": "https://www.instagram.com/reel/DJkJ5K0yxXi/",
+   "nota": "¡Descubre el poder del ballet para nuestros niños!"
+  },
+  {
+   "fecha": "2026-12-18",
    "hora": "10",
    "tipo": "video",
    "fuente": "repo",
@@ -695,6 +839,15 @@
    "ig_media_id": "18450747499184287",
    "permalink": "https://www.instagram.com/reel/DaA8Eh7h4mG/",
    "nota": "¡Pequeños pasos, grandes recuerdos! ✨🩰"
+  },
+  {
+   "fecha": "2026-12-19",
+   "hora": "07",
+   "tipo": "video",
+   "fuente": "instagram",
+   "ig_media_id": "18344775091141801",
+   "permalink": "https://www.instagram.com/reel/C_B4TITOC1M/",
+   "nota": "🎥✨ ¡Mira lo que nuestra talentosa alumna de ballet tiene que decir sobre su expe"
   },
   {
    "fecha": "2026-12-19",
@@ -736,6 +889,15 @@
   },
   {
    "fecha": "2026-12-20",
+   "hora": "07",
+   "tipo": "video",
+   "fuente": "instagram",
+   "ig_media_id": "18088863014662174",
+   "permalink": "https://www.instagram.com/reel/DcqpnTJx9Jg/",
+   "nota": "🩰✨ Hay momentos que no suceden sobre el escenario, pero que también forman a una"
+  },
+  {
+   "fecha": "2026-12-20",
    "hora": "10",
    "tipo": "video",
    "fuente": "repo",
@@ -771,6 +933,15 @@
    "ig_media_id": "18130810036492499",
    "permalink": "https://www.instagram.com/reel/DXXEqkqpHEQ/",
    "nota": "Hay momentos que van más allá de una clase… 💛"
+  },
+  {
+   "fecha": "2026-12-21",
+   "hora": "07",
+   "tipo": "video",
+   "fuente": "instagram",
+   "ig_media_id": "18124442404424935",
+   "permalink": "https://www.instagram.com/reel/DG8qQCPO7Yx/",
+   "nota": "🌟 “El ballet es más que un arte; es una forma de transformar vidas. 🩰✨ Nuestra e"
   },
   {
    "fecha": "2026-12-21",
@@ -812,6 +983,15 @@
   },
   {
    "fecha": "2026-12-22",
+   "hora": "07",
+   "tipo": "video",
+   "fuente": "instagram",
+   "ig_media_id": "17944543884319219",
+   "permalink": "https://www.instagram.com/reel/Dc1FffRgZP1/",
+   "nota": "🩰💦 BALLET EN EL AGUA | "
+  },
+  {
+   "fecha": "2026-12-22",
    "hora": "10",
    "tipo": "video",
    "fuente": "repo",
@@ -847,6 +1027,15 @@
    "ig_media_id": "18037205048740342",
    "permalink": "https://www.instagram.com/reel/DUToIRNAb9m/",
    "nota": "🌟 ¡Bienvenidos al mágico mundo del Baby Ballet! 🌟"
+  },
+  {
+   "fecha": "2026-12-23",
+   "hora": "07",
+   "tipo": "video",
+   "fuente": "instagram",
+   "ig_media_id": "18086690318138882",
+   "permalink": "https://www.instagram.com/reel/DU9p0Mvjbxs/",
+   "nota": "✨ ¡Descubre la Magia del Ballet desde los 3 años en Cúcuta! ✨"
   },
   {
    "fecha": "2026-12-23",
@@ -888,6 +1077,15 @@
   },
   {
    "fecha": "2026-12-24",
+   "hora": "07",
+   "tipo": "video",
+   "fuente": "instagram",
+   "ig_media_id": "17910147348391344",
+   "permalink": "https://www.instagram.com/reel/DXxbU0DN3Cj/",
+   "nota": "✨ Lo que vivimos… no se explica, se siente."
+  },
+  {
+   "fecha": "2026-12-24",
    "hora": "10",
    "tipo": "video",
    "fuente": "repo",
@@ -923,6 +1121,15 @@
    "archivo": "video/nochebuena.mp4",
    "nota": "nochebuena",
    "imagen_fija": "img/nochebuena.jpg"
+  },
+  {
+   "fecha": "2026-12-25",
+   "hora": "07",
+   "tipo": "video",
+   "fuente": "instagram",
+   "ig_media_id": "18103903634036152",
+   "permalink": "https://www.instagram.com/reel/DcJxhZOPxQp/",
+   "nota": "🩰 FORMAR A NUESTROS MAESTROS ES TAMBIÉN FORMAR EL FUTURO DE NUESTROS NIÑOS."
   },
   {
    "fecha": "2026-12-25",
@@ -964,6 +1171,15 @@
   },
   {
    "fecha": "2026-12-26",
+   "hora": "07",
+   "tipo": "video",
+   "fuente": "instagram",
+   "ig_media_id": "17848719114355407",
+   "permalink": "https://www.instagram.com/reel/DEpXMfWuuHm/",
+   "nota": "🎥✨ “Mi viaje en la Fundación Ballet de Cúcuta ha sido transformador. "
+  },
+  {
+   "fecha": "2026-12-26",
    "hora": "10",
    "tipo": "video",
    "fuente": "repo",
@@ -999,6 +1215,15 @@
    "ig_media_id": "18036058070152347",
    "permalink": "https://www.instagram.com/reel/C_QL7rWObzN/",
    "nota": "🎭✨ ¡Hola a todos! Soy Isabela Martínez y quiero compartir con ustedes mi pasión por el bal"
+  },
+  {
+   "fecha": "2026-12-27",
+   "hora": "07",
+   "tipo": "video",
+   "fuente": "instagram",
+   "ig_media_id": "17876471133319660",
+   "permalink": "https://www.instagram.com/reel/DI_irHbyTzF/",
+   "nota": "Desde el ballet hasta los ritmos folclóricos, cada estilo cuenta una historia y "
   },
   {
    "fecha": "2026-12-27",
@@ -1040,6 +1265,15 @@
   },
   {
    "fecha": "2026-12-28",
+   "hora": "07",
+   "tipo": "video",
+   "fuente": "instagram",
+   "ig_media_id": "18152561689405744",
+   "permalink": "https://www.instagram.com/reel/DP2RcmUDUNn/",
+   "nota": "Una experiencia que nos llenó el alma @escenariodanceopen "
+  },
+  {
+   "fecha": "2026-12-28",
    "hora": "10",
    "tipo": "video",
    "fuente": "repo",
@@ -1075,6 +1309,15 @@
    "ig_media_id": "17880283827052869",
    "permalink": "https://www.instagram.com/reel/C-38jxjuTIO/",
    "nota": "🌟✨ ¡Descubre la magia 🪄 del ballet 🩰 en la Fundación Ballet de Cúcuta! 🎭💖"
+  },
+  {
+   "fecha": "2026-12-29",
+   "hora": "07",
+   "tipo": "video",
+   "fuente": "instagram",
+   "ig_media_id": "18144655084495802",
+   "permalink": "https://www.instagram.com/reel/Db3gKtdOSOy/",
+   "nota": "🩰✨ Los sábados también pueden convertirse en el comienzo de un gran sueño."
   },
   {
    "fecha": "2026-12-29",
@@ -1116,6 +1359,15 @@
   },
   {
    "fecha": "2026-12-30",
+   "hora": "07",
+   "tipo": "video",
+   "fuente": "instagram",
+   "ig_media_id": "17877717009317901",
+   "permalink": "https://www.instagram.com/reel/DJRjyUNO52L/",
+   "nota": "¿Sabías que la inteligencia emocional se forma desde la infancia?"
+  },
+  {
+   "fecha": "2026-12-30",
    "hora": "10",
    "tipo": "video",
    "fuente": "repo",
@@ -1151,6 +1403,15 @@
    "archivo": "video/adultos.mp4",
    "nota": "adultos",
    "imagen_fija": "img/adultos.jpg"
+  },
+  {
+   "fecha": "2026-12-31",
+   "hora": "07",
+   "tipo": "video",
+   "fuente": "instagram",
+   "ig_media_id": "18067617466824423",
+   "permalink": "https://www.instagram.com/reel/DFA4MCwOt5P/",
+   "nota": "“Con pasión y dedicación, GUGA Nieto, un talentoso alumno de nuestra Fundación B"
   },
   {
    "fecha": "2026-12-31",
@@ -1192,6 +1453,15 @@
   },
   {
    "fecha": "2027-01-01",
+   "hora": "07",
+   "tipo": "video",
+   "fuente": "instagram",
+   "ig_media_id": "17928457746139769",
+   "permalink": "https://www.instagram.com/reel/DRKto5Ckcgb/",
+   "nota": "✨¡Transforma tu pasión en arte✨ 🩰"
+  },
+  {
+   "fecha": "2027-01-01",
    "hora": "10",
    "tipo": "video",
    "fuente": "repo",
@@ -1230,6 +1500,15 @@
   },
   {
    "fecha": "2027-01-02",
+   "hora": "07",
+   "tipo": "video",
+   "fuente": "instagram",
+   "ig_media_id": "18029526083242307",
+   "permalink": "https://www.instagram.com/reel/DDxt-TeOrAd/",
+   "nota": "#tbt La Fundación Ballet de Cúcuta presenta"
+  },
+  {
+   "fecha": "2027-01-02",
    "hora": "10",
    "tipo": "video",
    "fuente": "repo",
@@ -1265,6 +1544,15 @@
    "archivo": "video/resenas_google.mp4",
    "nota": "resenas_google",
    "imagen_fija": "img/resenas_google.jpg"
+  },
+  {
+   "fecha": "2027-01-03",
+   "hora": "07",
+   "tipo": "video",
+   "fuente": "instagram",
+   "ig_media_id": "18121907093105440",
+   "permalink": "https://www.instagram.com/reel/Df-iJoRxC0z/",
+   "nota": "¿Por qué elegir la Fundación Ballet de Cúcuta? 🩰 5 razones en 5 posiciones: maes"
   },
   {
    "fecha": "2027-01-03",
