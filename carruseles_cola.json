@@ -1,0 +1,152 @@
+{
+ "cuenta": "fundacionballetdecucuta",
+ "hora_local": "12:00 (carrusel en el feed) y 15:00 (carrusel en historias, en orden) America/Bogota",
+ "cola": [
+  {
+   "fecha": "2026-12-07",
+   "hora": "12",
+   "tipo": "carrusel",
+   "carpeta": "carruseles/c04_foco",
+   "nota": "c04_foco",
+   "imagenes": [
+    "carruseles/c04_foco/01.jpg",
+    "carruseles/c04_foco/02.jpg",
+    "carruseles/c04_foco/03.jpg",
+    "carruseles/c04_foco/04.jpg",
+    "carruseles/c04_foco/05.jpg",
+    "carruseles/c04_foco/06.jpg",
+    "carruseles/c04_foco/07.jpg",
+    "carruseles/c04_foco/08.jpg",
+    "carruseles/c04_foco/09.jpg"
+   ],
+   "caption": "Sigue la luz 🔦 Una tarde de noviembre, a la luz de un solo reflector: raíz, peso, tierra, silencio, fuerza… Cuando se apaga el reflector, la danza se queda encendida ✨\n\nDesliza 👉 y revive cada cuadro.\n\n🩰 Inscripciones 2027 abiertas\n📲 WhatsApp +57 324 379 6928\n🌐 fundacionballetcucuta.com\n\n#ballet #cucuta #danzacontemporanea #danza #teatro #recordaresvivir"
+  },
+  {
+   "fecha": "2026-12-08",
+   "hora": "15",
+   "tipo": "historias",
+   "carpeta": "historias_carrusel/c02_diapositivas",
+   "nota": "c02_diapositivas",
+   "imagenes": [
+    "historias_carrusel/c02_diapositivas/01.jpg",
+    "historias_carrusel/c02_diapositivas/02.jpg",
+    "historias_carrusel/c02_diapositivas/03.jpg",
+    "historias_carrusel/c02_diapositivas/04.jpg",
+    "historias_carrusel/c02_diapositivas/05.jpg",
+    "historias_carrusel/c02_diapositivas/06.jpg",
+    "historias_carrusel/c02_diapositivas/07.jpg",
+    "historias_carrusel/c02_diapositivas/08.jpg",
+    "historias_carrusel/c02_diapositivas/09.jpg"
+   ]
+  },
+  {
+   "fecha": "2026-12-09",
+   "hora": "12",
+   "tipo": "carrusel",
+   "carpeta": "carruseles/c01_negativo",
+   "nota": "c01_negativo",
+   "imagenes": [
+    "carruseles/c01_negativo/01.jpg",
+    "carruseles/c01_negativo/02.jpg",
+    "carruseles/c01_negativo/03.jpg",
+    "carruseles/c01_negativo/04.jpg",
+    "carruseles/c01_negativo/05.jpg",
+    "carruseles/c01_negativo/06.jpg",
+    "carruseles/c01_negativo/07.jpg",
+    "carruseles/c01_negativo/08.jpg",
+    "carruseles/c01_negativo/09.jpg"
+   ],
+   "caption": "🎞️ Revelado: 36 cuadros de una tarde de noviembre en el teatro. Vuelo, alma, giro, viento, libertad… Lo que se baila, se queda 🤍\n\n¿Estuviste esa tarde en el teatro? Cuéntanos en los comentarios 👇\n\n🩰 Inscripciones 2027 abiertas\n📲 WhatsApp +57 324 379 6928\n🌐 fundacionballetcucuta.com\n\n#ballet #cucuta #danza #balletclasico #teatro #recordaresvivir"
+  },
+  {
+   "fecha": "2026-12-10",
+   "hora": "15",
+   "tipo": "historias",
+   "carpeta": "historias_carrusel/c06_cianotipia",
+   "nota": "c06_cianotipia",
+   "imagenes": [
+    "historias_carrusel/c06_cianotipia/01.jpg",
+    "historias_carrusel/c06_cianotipia/02.jpg",
+    "historias_carrusel/c06_cianotipia/03.jpg",
+    "historias_carrusel/c06_cianotipia/04.jpg",
+    "historias_carrusel/c06_cianotipia/05.jpg",
+    "historias_carrusel/c06_cianotipia/06.jpg",
+    "historias_carrusel/c06_cianotipia/07.jpg",
+    "historias_carrusel/c06_cianotipia/08.jpg"
+   ]
+  },
+  {
+   "fecha": "2026-12-11",
+   "hora": "12",
+   "tipo": "carrusel",
+   "carpeta": "carruseles/c05_contactos",
+   "nota": "c05_contactos",
+   "imagenes": [
+    "carruseles/c05_contactos/01.jpg",
+    "carruseles/c05_contactos/02.jpg",
+    "carruseles/c05_contactos/03.jpg",
+    "carruseles/c05_contactos/04.jpg",
+    "carruseles/c05_contactos/05.jpg",
+    "carruseles/c05_contactos/06.jpg",
+    "carruseles/c05_contactos/07.jpg",
+    "carruseles/c05_contactos/08.jpg",
+    "carruseles/c05_contactos/09.jpg",
+    "carruseles/c05_contactos/10.jpg"
+   ],
+   "caption": "📸 Una función, rollo por rollo. En escena, entra, ritmo, chispa, estilo, aire… ¡bravo! Repasamos la hoja de contactos y descubrimos que todas son la mejor toma 🎬\n\n🩰 Inscripciones 2027 abiertas\n📲 WhatsApp +57 324 379 6928\n🌐 fundacionballetcucuta.com\n\n#ballet #cucuta #danza #balletinfantil #teatro #recordaresvivir"
+  },
+  {
+   "fecha": "2026-12-12",
+   "hora": "15",
+   "tipo": "historias",
+   "carpeta": "historias_carrusel/c03_empanado",
+   "nota": "c03_empanado",
+   "imagenes": [
+    "historias_carrusel/c03_empanado/01.jpg",
+    "historias_carrusel/c03_empanado/02.jpg",
+    "historias_carrusel/c03_empanado/03.jpg",
+    "historias_carrusel/c03_empanado/04.jpg",
+    "historias_carrusel/c03_empanado/05.jpg",
+    "historias_carrusel/c03_empanado/06.jpg",
+    "historias_carrusel/c03_empanado/07.jpg",
+    "historias_carrusel/c03_empanado/08.jpg",
+    "historias_carrusel/c03_empanado/09.jpg"
+   ]
+  },
+  {
+   "fecha": "2026-12-13",
+   "hora": "12",
+   "tipo": "carrusel",
+   "carpeta": "carruseles/c07_postales",
+   "nota": "c07_postales",
+   "imagenes": [
+    "carruseles/c07_postales/01.jpg",
+    "carruseles/c07_postales/02.jpg",
+    "carruseles/c07_postales/03.jpg",
+    "carruseles/c07_postales/04.jpg",
+    "carruseles/c07_postales/05.jpg",
+    "carruseles/c07_postales/06.jpg",
+    "carruseles/c07_postales/07.jpg",
+    "carruseles/c07_postales/08.jpg",
+    "carruseles/c07_postales/09.jpg"
+   ],
+   "caption": "💌 Correo de una tarde de teatro. Saludos desde el escenario, con todo el corazón: pequeñas y valientes, vestidos que giran, brazos al cielo.\n\nQuerida familia: gracias por llenar el teatro aquella tarde. Cada aplauso nos sigue empujando al próximo escenario 🩰\n\n🩰 Inscripciones 2027 abiertas\n📲 WhatsApp +57 324 379 6928\n🌐 fundacionballetcucuta.com\n\n#ballet #cucuta #danza #balletinfantil #teatro #recordaresvivir"
+  },
+  {
+   "fecha": "2026-12-14",
+   "hora": "15",
+   "tipo": "historias",
+   "carpeta": "historias_carrusel/c08_recortes",
+   "nota": "c08_recortes",
+   "imagenes": [
+    "historias_carrusel/c08_recortes/01.jpg",
+    "historias_carrusel/c08_recortes/02.jpg",
+    "historias_carrusel/c08_recortes/03.jpg",
+    "historias_carrusel/c08_recortes/04.jpg",
+    "historias_carrusel/c08_recortes/05.jpg",
+    "historias_carrusel/c08_recortes/06.jpg",
+    "historias_carrusel/c08_recortes/07.jpg"
+   ]
+  }
+ ]
+}
