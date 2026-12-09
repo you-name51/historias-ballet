@@ -53,25 +53,6 @@
     },
     {
       "fecha": "2026-12-09",
-      "hora": "12",
-      "tipo": "carrusel",
-      "carpeta": "carruseles/c01_negativo",
-      "nota": "c01_negativo",
-      "imagenes": [
-        "carruseles/c01_negativo/01.jpg",
-        "carruseles/c01_negativo/02.jpg",
-        "carruseles/c01_negativo/03.jpg",
-        "carruseles/c01_negativo/04.jpg",
-        "carruseles/c01_negativo/05.jpg",
-        "carruseles/c01_negativo/06.jpg",
-        "carruseles/c01_negativo/07.jpg",
-        "carruseles/c01_negativo/08.jpg",
-        "carruseles/c01_negativo/09.jpg"
-      ],
-      "caption": "🎞️ Revelado: 36 cuadros de una tarde de noviembre en el teatro. Vuelo, alma, giro, viento, libertad… Lo que se baila, se queda 🤍\n\n¿Estuviste esa tarde en el teatro? Cuéntanos en los comentarios 👇\n\n🩰 Inscripciones 2027 abiertas\n📲 WhatsApp +57 324 379 6928\n🌐 fundacionballetcucuta.com\n\n#ballet #cucuta #danza #balletclasico #teatro #recordaresvivir"
-    },
-    {
-      "fecha": "2026-12-09",
       "hora": "15",
       "tipo": "historias",
       "carpeta": "historias_carrusel/h01_camerino_rey_leon",
@@ -99,6 +80,25 @@
         "historias_carrusel/h01_camerino_rey_leon/09.mp4"
       ],
       "musica": "propia (trabajo/recordar/videos_historias_carrusel.py)"
+    },
+    {
+      "fecha": "2026-12-09",
+      "hora": "19",
+      "tipo": "carrusel",
+      "carpeta": "carruseles/c01_negativo",
+      "nota": "c01_negativo",
+      "imagenes": [
+        "carruseles/c01_negativo/01.jpg",
+        "carruseles/c01_negativo/02.jpg",
+        "carruseles/c01_negativo/03.jpg",
+        "carruseles/c01_negativo/04.jpg",
+        "carruseles/c01_negativo/05.jpg",
+        "carruseles/c01_negativo/06.jpg",
+        "carruseles/c01_negativo/07.jpg",
+        "carruseles/c01_negativo/08.jpg",
+        "carruseles/c01_negativo/09.jpg"
+      ],
+      "caption": "🎞️ Revelado: 36 cuadros de una tarde de noviembre en el teatro. Vuelo, alma, giro, viento, libertad… Lo que se baila, se queda 🤍\n\n¿Estuviste esa tarde en el teatro? Cuéntanos en los comentarios 👇\n\n🩰 Inscripciones 2027 abiertas\n📲 WhatsApp +57 324 379 6928\n🌐 fundacionballetcucuta.com\n\n#ballet #cucuta #danza #balletclasico #teatro #recordaresvivir"
     },
     {
       "fecha": "2026-12-10",
@@ -171,8 +171,8 @@
       "musica": "propia (trabajo/recordar/videos_historias_carrusel.py)"
     },
     {
-      "fecha": "2026-12-11",
-      "hora": "19",
+      "fecha": "2026-12-12",
+      "hora": "06",
       "tipo": "carrusel",
       "carpeta": "carruseles/c05_contactos",
       "nota": "c05_contactos",
@@ -258,25 +258,6 @@
     },
     {
       "fecha": "2026-12-14",
-      "hora": "06",
-      "tipo": "carrusel",
-      "carpeta": "carruseles/c07_postales",
-      "nota": "c07_postales",
-      "imagenes": [
-        "carruseles/c07_postales/01.jpg",
-        "carruseles/c07_postales/02.jpg",
-        "carruseles/c07_postales/03.jpg",
-        "carruseles/c07_postales/04.jpg",
-        "carruseles/c07_postales/05.jpg",
-        "carruseles/c07_postales/06.jpg",
-        "carruseles/c07_postales/07.jpg",
-        "carruseles/c07_postales/08.jpg",
-        "carruseles/c07_postales/09.jpg"
-      ],
-      "caption": "💌 Correo de una tarde de teatro. Saludos desde el escenario, con todo el corazón: pequeñas y valientes, vestidos que giran, brazos al cielo.\n\nQuerida familia: gracias por llenar el teatro aquella tarde. Cada aplauso nos sigue empujando al próximo escenario 🩰\n\n🩰 Inscripciones 2027 abiertas\n📲 WhatsApp +57 324 379 6928\n🌐 fundacionballetcucuta.com\n\n#ballet #cucuta #danza #balletinfantil #teatro #recordaresvivir"
-    },
-    {
-      "fecha": "2026-12-14",
       "hora": "15",
       "tipo": "historias",
       "carpeta": "historias_carrusel/c08_recortes",
@@ -342,6 +323,25 @@
         "historias_carrusel/h04_tangos_boleros/15.mp4"
       ],
       "musica": "propia (trabajo/recordar/videos_historias_carrusel.py)"
+    },
+    {
+      "fecha": "2026-12-15",
+      "hora": "19",
+      "tipo": "carrusel",
+      "carpeta": "carruseles/c07_postales",
+      "nota": "c07_postales",
+      "imagenes": [
+        "carruseles/c07_postales/01.jpg",
+        "carruseles/c07_postales/02.jpg",
+        "carruseles/c07_postales/03.jpg",
+        "carruseles/c07_postales/04.jpg",
+        "carruseles/c07_postales/05.jpg",
+        "carruseles/c07_postales/06.jpg",
+        "carruseles/c07_postales/07.jpg",
+        "carruseles/c07_postales/08.jpg",
+        "carruseles/c07_postales/09.jpg"
+      ],
+      "caption": "💌 Correo de una tarde de teatro. Saludos desde el escenario, con todo el corazón: pequeñas y valientes, vestidos que giran, brazos al cielo.\n\nQuerida familia: gracias por llenar el teatro aquella tarde. Cada aplauso nos sigue empujando al próximo escenario 🩰\n\n🩰 Inscripciones 2027 abiertas\n📲 WhatsApp +57 324 379 6928\n🌐 fundacionballetcucuta.com\n\n#ballet #cucuta #danza #balletinfantil #teatro #recordaresvivir"
     }
   ]
 }
