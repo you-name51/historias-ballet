@@ -3,69 +3,6 @@
  "hora_local": "America/Bogota",
  "cola": [
   {
-   "fecha": "2026-12-12",
-   "hora": "07",
-   "archivo": "historias_carrusel/c03_empanado/01.mp4",
-   "imagen": "historias_carrusel/c03_empanado/01.jpg",
-   "nota": "c03_empanado 1/9"
-  },
-  {
-   "fecha": "2026-12-12",
-   "hora": "09",
-   "archivo": "historias_carrusel/c03_empanado/02.mp4",
-   "imagen": "historias_carrusel/c03_empanado/02.jpg",
-   "nota": "c03_empanado 2/9"
-  },
-  {
-   "fecha": "2026-12-12",
-   "hora": "11",
-   "archivo": "historias_carrusel/c03_empanado/03.mp4",
-   "imagen": "historias_carrusel/c03_empanado/03.jpg",
-   "nota": "c03_empanado 3/9"
-  },
-  {
-   "fecha": "2026-12-12",
-   "hora": "12",
-   "archivo": "historias_carrusel/c03_empanado/04.mp4",
-   "imagen": "historias_carrusel/c03_empanado/04.jpg",
-   "nota": "c03_empanado 4/9"
-  },
-  {
-   "fecha": "2026-12-12",
-   "hora": "14",
-   "archivo": "historias_carrusel/c03_empanado/05.mp4",
-   "imagen": "historias_carrusel/c03_empanado/05.jpg",
-   "nota": "c03_empanado 5/9"
-  },
-  {
-   "fecha": "2026-12-12",
-   "hora": "16",
-   "archivo": "historias_carrusel/c03_empanado/06.mp4",
-   "imagen": "historias_carrusel/c03_empanado/06.jpg",
-   "nota": "c03_empanado 6/9"
-  },
-  {
-   "fecha": "2026-12-12",
-   "hora": "18",
-   "archivo": "historias_carrusel/c03_empanado/07.mp4",
-   "imagen": "historias_carrusel/c03_empanado/07.jpg",
-   "nota": "c03_empanado 7/9"
-  },
-  {
-   "fecha": "2026-12-12",
-   "hora": "19",
-   "archivo": "historias_carrusel/c03_empanado/08.mp4",
-   "imagen": "historias_carrusel/c03_empanado/08.jpg",
-   "nota": "c03_empanado 8/9"
-  },
-  {
-   "fecha": "2026-12-12",
-   "hora": "21",
-   "archivo": "historias_carrusel/c03_empanado/09.mp4",
-   "imagen": "historias_carrusel/c03_empanado/09.jpg",
-   "nota": "c03_empanado 9/9"
-  },
-  {
    "fecha": "2026-12-13",
    "hora": "07",
    "archivo": "historias_carrusel/h03_pequenas_bailarinas/01.mp4",
