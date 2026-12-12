@@ -512,194 +512,6 @@
    "imagen_fija": "img/bola_navidad.jpg"
   },
   {
-   "fecha": "2026-12-12",
-   "hora": "07",
-   "tipo": "video",
-   "fuente": "instagram",
-   "ig_media_id": "18137502448513667",
-   "permalink": "https://www.instagram.com/reel/DWnUKf1N_GE/",
-   "nota": "¿Tu hija es tímida o insegura? 💭"
-  },
-  {
-   "fecha": "2026-12-12",
-   "hora": "10",
-   "tipo": "video",
-   "fuente": "repo",
-   "archivo": "video/p15_edades.mp4",
-   "nota": "p15_edades",
-   "imagen_fija": "img/p15_edades.jpg",
-   "serie": "por_que_elegirnos"
-  },
-  {
-   "fecha": "2026-12-12",
-   "hora": "13",
-   "tipo": "video",
-   "fuente": "instagram",
-   "ig_media_id": "17905963386501029",
-   "permalink": "https://www.instagram.com/reel/Dce6APdQdV2/",
-   "nota": "🌻 “Tienes en los ojos girasoles cuando me miras…” 🌻"
-  },
-  {
-   "fecha": "2026-12-12",
-   "hora": "17",
-   "tipo": "video",
-   "fuente": "repo",
-   "archivo": "video/p16_seguras.mp4",
-   "nota": "p16_seguras",
-   "imagen_fija": "img/p16_seguras.jpg",
-   "serie": "por_que_elegirnos"
-  },
-  {
-   "fecha": "2026-12-12",
-   "hora": "20",
-   "tipo": "video",
-   "fuente": "repo",
-   "archivo": "video/velas_gala.mp4",
-   "nota": "velas_gala",
-   "imagen_fija": "img/velas_gala.jpg"
-  },
-  {
-   "fecha": "2026-12-13",
-   "hora": "07",
-   "tipo": "video",
-   "fuente": "instagram",
-   "ig_media_id": "18096878462411601",
-   "permalink": "https://www.instagram.com/reel/DeUvouVJK9k/",
-   "nota": "🩰✨ WORK TOUR | FUNDACIÓN BALLET DE CÚCUTA ❤️"
-  },
-  {
-   "fecha": "2026-12-13",
-   "hora": "10",
-   "tipo": "video",
-   "fuente": "repo",
-   "archivo": "video/p17_social.mp4",
-   "nota": "p17_social",
-   "imagen_fija": "img/p17_social.jpg",
-   "serie": "por_que_elegirnos"
-  },
-  {
-   "fecha": "2026-12-13",
-   "hora": "13",
-   "tipo": "video",
-   "fuente": "instagram",
-   "ig_media_id": "18075083689927847",
-   "permalink": "https://www.instagram.com/reel/DLH-cJzA8XG/",
-   "nota": "Cada paso tiene una historia… 🩰"
-  },
-  {
-   "fecha": "2026-12-13",
-   "hora": "17",
-   "tipo": "video",
-   "fuente": "repo",
-   "archivo": "video/p18_festival.mp4",
-   "nota": "p18_festival",
-   "imagen_fija": "img/p18_festival.jpg",
-   "serie": "por_que_elegirnos"
-  },
-  {
-   "fecha": "2026-12-13",
-   "hora": "20",
-   "tipo": "video",
-   "fuente": "instagram",
-   "ig_media_id": "18202714324318650",
-   "permalink": "https://www.instagram.com/reel/Dbi6StPMUNg/",
-   "nota": "Hay sueños que empiezan con un primer paso… y otros que comienzan con una clase de ballet."
-  },
-  {
-   "fecha": "2026-12-14",
-   "hora": "07",
-   "tipo": "video",
-   "fuente": "instagram",
-   "ig_media_id": "18043383728568906",
-   "permalink": "https://www.instagram.com/reel/DJoxv8nt82s/",
-   "nota": "¿Sabías que el ballet no solo es arte… también es disciplina, fuerza, expresión "
-  },
-  {
-   "fecha": "2026-12-14",
-   "hora": "10",
-   "tipo": "video",
-   "fuente": "repo",
-   "archivo": "video/p19_convenios.mp4",
-   "nota": "p19_convenios",
-   "imagen_fija": "img/p19_convenios.jpg",
-   "serie": "por_que_elegirnos"
-  },
-  {
-   "fecha": "2026-12-14",
-   "hora": "13",
-   "tipo": "video",
-   "fuente": "repo",
-   "archivo": "video/saltar.mp4",
-   "nota": "saltar",
-   "imagen_fija": "img/saltar.jpg"
-  },
-  {
-   "fecha": "2026-12-14",
-   "hora": "17",
-   "tipo": "video",
-   "fuente": "repo",
-   "archivo": "video/p20_teatros.mp4",
-   "nota": "p20_teatros",
-   "imagen_fija": "img/p20_teatros.jpg",
-   "serie": "por_que_elegirnos"
-  },
-  {
-   "fecha": "2026-12-14",
-   "hora": "20",
-   "tipo": "video",
-   "fuente": "instagram",
-   "ig_media_id": "18137394079564846",
-   "permalink": "https://www.instagram.com/reel/DbYtNPqsTsC/",
-   "nota": "ELLA ES ROSARIO"
-  },
-  {
-   "fecha": "2026-12-15",
-   "hora": "07",
-   "tipo": "video",
-   "fuente": "instagram",
-   "ig_media_id": "18108066676907997",
-   "permalink": "https://www.instagram.com/reel/DXuBEqgjHEF/",
-   "nota": "Un bolero… una historia… un sentimiento que se hizo danza. ✨"
-  },
-  {
-   "fecha": "2026-12-15",
-   "hora": "10",
-   "tipo": "video",
-   "fuente": "repo",
-   "archivo": "video/p21_director.mp4",
-   "nota": "p21_director",
-   "imagen_fija": "img/p21_director.jpg",
-   "serie": "por_que_elegirnos"
-  },
-  {
-   "fecha": "2026-12-15",
-   "hora": "13",
-   "tipo": "video",
-   "fuente": "repo",
-   "archivo": "video/faltan_diez.mp4",
-   "nota": "faltan_diez",
-   "imagen_fija": "img/faltan_diez.jpg"
-  },
-  {
-   "fecha": "2026-12-15",
-   "hora": "17",
-   "tipo": "video",
-   "fuente": "repo",
-   "archivo": "video/p22_numeros.mp4",
-   "nota": "p22_numeros",
-   "imagen_fija": "img/p22_numeros.jpg",
-   "serie": "por_que_elegirnos"
-  },
-  {
-   "fecha": "2026-12-15",
-   "hora": "20",
-   "tipo": "video",
-   "fuente": "instagram",
-   "ig_media_id": "18072481045698560",
-   "permalink": "https://www.instagram.com/reel/DG6Xc8MPpTJ/",
-   "nota": "Nuestro programa de ballet en el Hogar de Paso Santa Rosa de Lima es una iniciativa de lab"
-  },
-  {
    "fecha": "2026-12-16",
    "hora": "07",
    "tipo": "video",
@@ -1591,6 +1403,185 @@
    "archivo": "video/mascara.mp4",
    "nota": "mascara (reprogramada: no salió el 2 dic 8 pm)",
    "imagen_fija": "img/mascara.jpg"
+  },
+  {
+   "fecha": "2027-01-04",
+   "hora": "07",
+   "tipo": "video",
+   "fuente": "instagram",
+   "ig_media_id": "18137502448513667",
+   "permalink": "https://www.instagram.com/reel/DWnUKf1N_GE/",
+   "nota": "¿Tu hija es tímida o insegura? 💭 (corrida desde 2026-12-12 por día de secuencia)"
+  },
+  {
+   "fecha": "2027-01-04",
+   "hora": "10",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p15_edades.mp4",
+   "nota": "p15_edades (corrida desde 2026-12-12 por día de secuencia)",
+   "imagen_fija": "img/p15_edades.jpg",
+   "serie": "por_que_elegirnos"
+  },
+  {
+   "fecha": "2027-01-04",
+   "hora": "13",
+   "tipo": "video",
+   "fuente": "instagram",
+   "ig_media_id": "17905963386501029",
+   "permalink": "https://www.instagram.com/reel/Dce6APdQdV2/",
+   "nota": "🌻 “Tienes en los ojos girasoles cuando me miras…” 🌻 (corrida desde 2026-12-12 por día de secuencia)"
+  },
+  {
+   "fecha": "2027-01-04",
+   "hora": "17",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p16_seguras.mp4",
+   "nota": "p16_seguras (corrida desde 2026-12-12 por día de secuencia)",
+   "imagen_fija": "img/p16_seguras.jpg",
+   "serie": "por_que_elegirnos"
+  },
+  {
+   "fecha": "2027-01-04",
+   "hora": "20",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/velas_gala.mp4",
+   "nota": "velas_gala (corrida desde 2026-12-12 por día de secuencia)",
+   "imagen_fija": "img/velas_gala.jpg"
+  },
+  {
+   "fecha": "2027-01-05",
+   "hora": "07",
+   "tipo": "video",
+   "fuente": "instagram",
+   "ig_media_id": "18096878462411601",
+   "permalink": "https://www.instagram.com/reel/DeUvouVJK9k/",
+   "nota": "🩰✨ WORK TOUR | FUNDACIÓN BALLET DE CÚCUTA ❤️ (corrida desde 2026-12-13 por día de secuencia)"
+  },
+  {
+   "fecha": "2027-01-05",
+   "hora": "10",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p17_social.mp4",
+   "nota": "p17_social (corrida desde 2026-12-13 por día de secuencia)",
+   "imagen_fija": "img/p17_social.jpg",
+   "serie": "por_que_elegirnos"
+  },
+  {
+   "fecha": "2027-01-05",
+   "hora": "13",
+   "tipo": "video",
+   "fuente": "instagram",
+   "ig_media_id": "18075083689927847",
+   "permalink": "https://www.instagram.com/reel/DLH-cJzA8XG/",
+   "nota": "Cada paso tiene una historia… 🩰 (corrida desde 2026-12-13 por día de secuencia)"
+  },
+  {
+   "fecha": "2027-01-05",
+   "hora": "17",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p18_festival.mp4",
+   "nota": "p18_festival (corrida desde 2026-12-13 por día de secuencia)",
+   "imagen_fija": "img/p18_festival.jpg",
+   "serie": "por_que_elegirnos"
+  },
+  {
+   "fecha": "2027-01-05",
+   "hora": "20",
+   "tipo": "video",
+   "fuente": "instagram",
+   "ig_media_id": "18202714324318650",
+   "permalink": "https://www.instagram.com/reel/Dbi6StPMUNg/",
+   "nota": "Hay sueños que empiezan con un primer paso… y otros que comienzan con una clase de ballet. (corrida desde 2026-12-13 por día de secuencia)"
+  },
+  {
+   "fecha": "2027-01-06",
+   "hora": "07",
+   "tipo": "video",
+   "fuente": "instagram",
+   "ig_media_id": "18043383728568906",
+   "permalink": "https://www.instagram.com/reel/DJoxv8nt82s/",
+   "nota": "¿Sabías que el ballet no solo es arte… también es disciplina, fuerza, expresión  (corrida desde 2026-12-14 por día de secuencia)"
+  },
+  {
+   "fecha": "2027-01-06",
+   "hora": "10",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p19_convenios.mp4",
+   "nota": "p19_convenios (corrida desde 2026-12-14 por día de secuencia)",
+   "imagen_fija": "img/p19_convenios.jpg",
+   "serie": "por_que_elegirnos"
+  },
+  {
+   "fecha": "2027-01-06",
+   "hora": "13",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/saltar.mp4",
+   "nota": "saltar (corrida desde 2026-12-14 por día de secuencia)",
+   "imagen_fija": "img/saltar.jpg"
+  },
+  {
+   "fecha": "2027-01-06",
+   "hora": "17",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p20_teatros.mp4",
+   "nota": "p20_teatros (corrida desde 2026-12-14 por día de secuencia)",
+   "imagen_fija": "img/p20_teatros.jpg",
+   "serie": "por_que_elegirnos"
+  },
+  {
+   "fecha": "2027-01-06",
+   "hora": "20",
+   "tipo": "video",
+   "fuente": "instagram",
+   "ig_media_id": "18137394079564846",
+   "permalink": "https://www.instagram.com/reel/DbYtNPqsTsC/",
+   "nota": "ELLA ES ROSARIO (corrida desde 2026-12-14 por día de secuencia)"
+  },
+  {
+   "fecha": "2027-01-07",
+   "hora": "07",
+   "tipo": "video",
+   "fuente": "instagram",
+   "ig_media_id": "18108066676907997",
+   "permalink": "https://www.instagram.com/reel/DXuBEqgjHEF/",
+   "nota": "Un bolero… una historia… un sentimiento que se hizo danza. ✨ (corrida desde 2026-12-15 por día de secuencia)"
+  },
+  {
+   "fecha": "2027-01-07",
+   "hora": "10",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p21_director.mp4",
+   "nota": "p21_director (corrida desde 2026-12-15 por día de secuencia)",
+   "imagen_fija": "img/p21_director.jpg",
+   "serie": "por_que_elegirnos"
+  },
+  {
+   "fecha": "2027-01-07",
+   "hora": "13",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p22_numeros.mp4",
+   "nota": "p22_numeros (corrida desde 2026-12-15 por día de secuencia)",
+   "imagen_fija": "img/p22_numeros.jpg",
+   "serie": "por_que_elegirnos"
+  },
+  {
+   "fecha": "2027-01-07",
+   "hora": "17",
+   "tipo": "video",
+   "fuente": "instagram",
+   "ig_media_id": "18072481045698560",
+   "permalink": "https://www.instagram.com/reel/DG6Xc8MPpTJ/",
+   "nota": "Nuestro programa de ballet en el Hogar de Paso Santa Rosa de Lima es una iniciativa de lab (corrida desde 2026-12-15 por día de secuencia)"
   }
  ]
 }

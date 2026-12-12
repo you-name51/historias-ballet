@@ -1,0 +1,307 @@
+{
+ "cuenta": "fundacionballetdecucuta",
+ "hora_local": "America/Bogota",
+ "cola": [
+  {
+   "fecha": "2026-12-12",
+   "hora": "07",
+   "archivo": "historias_carrusel/c03_empanado/01.mp4",
+   "imagen": "historias_carrusel/c03_empanado/01.jpg",
+   "nota": "c03_empanado 1/9"
+  },
+  {
+   "fecha": "2026-12-12",
+   "hora": "09",
+   "archivo": "historias_carrusel/c03_empanado/02.mp4",
+   "imagen": "historias_carrusel/c03_empanado/02.jpg",
+   "nota": "c03_empanado 2/9"
+  },
+  {
+   "fecha": "2026-12-12",
+   "hora": "11",
+   "archivo": "historias_carrusel/c03_empanado/03.mp4",
+   "imagen": "historias_carrusel/c03_empanado/03.jpg",
+   "nota": "c03_empanado 3/9"
+  },
+  {
+   "fecha": "2026-12-12",
+   "hora": "12",
+   "archivo": "historias_carrusel/c03_empanado/04.mp4",
+   "imagen": "historias_carrusel/c03_empanado/04.jpg",
+   "nota": "c03_empanado 4/9"
+  },
+  {
+   "fecha": "2026-12-12",
+   "hora": "14",
+   "archivo": "historias_carrusel/c03_empanado/05.mp4",
+   "imagen": "historias_carrusel/c03_empanado/05.jpg",
+   "nota": "c03_empanado 5/9"
+  },
+  {
+   "fecha": "2026-12-12",
+   "hora": "16",
+   "archivo": "historias_carrusel/c03_empanado/06.mp4",
+   "imagen": "historias_carrusel/c03_empanado/06.jpg",
+   "nota": "c03_empanado 6/9"
+  },
+  {
+   "fecha": "2026-12-12",
+   "hora": "18",
+   "archivo": "historias_carrusel/c03_empanado/07.mp4",
+   "imagen": "historias_carrusel/c03_empanado/07.jpg",
+   "nota": "c03_empanado 7/9"
+  },
+  {
+   "fecha": "2026-12-12",
+   "hora": "19",
+   "archivo": "historias_carrusel/c03_empanado/08.mp4",
+   "imagen": "historias_carrusel/c03_empanado/08.jpg",
+   "nota": "c03_empanado 8/9"
+  },
+  {
+   "fecha": "2026-12-12",
+   "hora": "21",
+   "archivo": "historias_carrusel/c03_empanado/09.mp4",
+   "imagen": "historias_carrusel/c03_empanado/09.jpg",
+   "nota": "c03_empanado 9/9"
+  },
+  {
+   "fecha": "2026-12-13",
+   "hora": "07",
+   "archivo": "historias_carrusel/h03_pequenas_bailarinas/01.mp4",
+   "imagen": "historias_carrusel/h03_pequenas_bailarinas/01.jpg",
+   "nota": "h03_pequenas_bailarinas 1/12"
+  },
+  {
+   "fecha": "2026-12-13",
+   "hora": "08",
+   "archivo": "historias_carrusel/h03_pequenas_bailarinas/02.mp4",
+   "imagen": "historias_carrusel/h03_pequenas_bailarinas/02.jpg",
+   "nota": "h03_pequenas_bailarinas 2/12"
+  },
+  {
+   "fecha": "2026-12-13",
+   "hora": "10",
+   "archivo": "historias_carrusel/h03_pequenas_bailarinas/03.mp4",
+   "imagen": "historias_carrusel/h03_pequenas_bailarinas/03.jpg",
+   "nota": "h03_pequenas_bailarinas 3/12"
+  },
+  {
+   "fecha": "2026-12-13",
+   "hora": "11",
+   "archivo": "historias_carrusel/h03_pequenas_bailarinas/04.mp4",
+   "imagen": "historias_carrusel/h03_pequenas_bailarinas/04.jpg",
+   "nota": "h03_pequenas_bailarinas 4/12"
+  },
+  {
+   "fecha": "2026-12-13",
+   "hora": "12",
+   "archivo": "historias_carrusel/h03_pequenas_bailarinas/05.mp4",
+   "imagen": "historias_carrusel/h03_pequenas_bailarinas/05.jpg",
+   "nota": "h03_pequenas_bailarinas 5/12"
+  },
+  {
+   "fecha": "2026-12-13",
+   "hora": "13",
+   "archivo": "historias_carrusel/h03_pequenas_bailarinas/06.mp4",
+   "imagen": "historias_carrusel/h03_pequenas_bailarinas/06.jpg",
+   "nota": "h03_pequenas_bailarinas 6/12"
+  },
+  {
+   "fecha": "2026-12-13",
+   "hora": "15",
+   "archivo": "historias_carrusel/h03_pequenas_bailarinas/07.mp4",
+   "imagen": "historias_carrusel/h03_pequenas_bailarinas/07.jpg",
+   "nota": "h03_pequenas_bailarinas 7/12"
+  },
+  {
+   "fecha": "2026-12-13",
+   "hora": "16",
+   "archivo": "historias_carrusel/h03_pequenas_bailarinas/08.mp4",
+   "imagen": "historias_carrusel/h03_pequenas_bailarinas/08.jpg",
+   "nota": "h03_pequenas_bailarinas 8/12"
+  },
+  {
+   "fecha": "2026-12-13",
+   "hora": "17",
+   "archivo": "historias_carrusel/h03_pequenas_bailarinas/09.mp4",
+   "imagen": "historias_carrusel/h03_pequenas_bailarinas/09.jpg",
+   "nota": "h03_pequenas_bailarinas 9/12"
+  },
+  {
+   "fecha": "2026-12-13",
+   "hora": "18",
+   "archivo": "historias_carrusel/h03_pequenas_bailarinas/10.mp4",
+   "imagen": "historias_carrusel/h03_pequenas_bailarinas/10.jpg",
+   "nota": "h03_pequenas_bailarinas 10/12"
+  },
+  {
+   "fecha": "2026-12-13",
+   "hora": "20",
+   "archivo": "historias_carrusel/h03_pequenas_bailarinas/11.mp4",
+   "imagen": "historias_carrusel/h03_pequenas_bailarinas/11.jpg",
+   "nota": "h03_pequenas_bailarinas 11/12"
+  },
+  {
+   "fecha": "2026-12-13",
+   "hora": "21",
+   "archivo": "historias_carrusel/h03_pequenas_bailarinas/12.mp4",
+   "imagen": "historias_carrusel/h03_pequenas_bailarinas/12.jpg",
+   "nota": "h03_pequenas_bailarinas 12/12"
+  },
+  {
+   "fecha": "2026-12-14",
+   "hora": "07",
+   "archivo": "historias_carrusel/c08_recortes/01.mp4",
+   "imagen": "historias_carrusel/c08_recortes/01.jpg",
+   "nota": "c08_recortes 1/7"
+  },
+  {
+   "fecha": "2026-12-14",
+   "hora": "09",
+   "archivo": "historias_carrusel/c08_recortes/02.mp4",
+   "imagen": "historias_carrusel/c08_recortes/02.jpg",
+   "nota": "c08_recortes 2/7"
+  },
+  {
+   "fecha": "2026-12-14",
+   "hora": "12",
+   "archivo": "historias_carrusel/c08_recortes/03.mp4",
+   "imagen": "historias_carrusel/c08_recortes/03.jpg",
+   "nota": "c08_recortes 3/7"
+  },
+  {
+   "fecha": "2026-12-14",
+   "hora": "14",
+   "archivo": "historias_carrusel/c08_recortes/04.mp4",
+   "imagen": "historias_carrusel/c08_recortes/04.jpg",
+   "nota": "c08_recortes 4/7"
+  },
+  {
+   "fecha": "2026-12-14",
+   "hora": "16",
+   "archivo": "historias_carrusel/c08_recortes/05.mp4",
+   "imagen": "historias_carrusel/c08_recortes/05.jpg",
+   "nota": "c08_recortes 5/7"
+  },
+  {
+   "fecha": "2026-12-14",
+   "hora": "19",
+   "archivo": "historias_carrusel/c08_recortes/06.mp4",
+   "imagen": "historias_carrusel/c08_recortes/06.jpg",
+   "nota": "c08_recortes 6/7"
+  },
+  {
+   "fecha": "2026-12-14",
+   "hora": "21",
+   "archivo": "historias_carrusel/c08_recortes/07.mp4",
+   "imagen": "historias_carrusel/c08_recortes/07.jpg",
+   "nota": "c08_recortes 7/7"
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "07",
+   "archivo": "historias_carrusel/h04_tangos_boleros/01.mp4",
+   "imagen": "historias_carrusel/h04_tangos_boleros/01.jpg",
+   "nota": "h04_tangos_boleros 1/15"
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "08",
+   "archivo": "historias_carrusel/h04_tangos_boleros/02.mp4",
+   "imagen": "historias_carrusel/h04_tangos_boleros/02.jpg",
+   "nota": "h04_tangos_boleros 2/15"
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "09",
+   "archivo": "historias_carrusel/h04_tangos_boleros/03.mp4",
+   "imagen": "historias_carrusel/h04_tangos_boleros/03.jpg",
+   "nota": "h04_tangos_boleros 3/15"
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "10",
+   "archivo": "historias_carrusel/h04_tangos_boleros/04.mp4",
+   "imagen": "historias_carrusel/h04_tangos_boleros/04.jpg",
+   "nota": "h04_tangos_boleros 4/15"
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "11",
+   "archivo": "historias_carrusel/h04_tangos_boleros/05.mp4",
+   "imagen": "historias_carrusel/h04_tangos_boleros/05.jpg",
+   "nota": "h04_tangos_boleros 5/15"
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "12",
+   "archivo": "historias_carrusel/h04_tangos_boleros/06.mp4",
+   "imagen": "historias_carrusel/h04_tangos_boleros/06.jpg",
+   "nota": "h04_tangos_boleros 6/15"
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "13",
+   "archivo": "historias_carrusel/h04_tangos_boleros/07.mp4",
+   "imagen": "historias_carrusel/h04_tangos_boleros/07.jpg",
+   "nota": "h04_tangos_boleros 7/15"
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "14",
+   "archivo": "historias_carrusel/h04_tangos_boleros/08.mp4",
+   "imagen": "historias_carrusel/h04_tangos_boleros/08.jpg",
+   "nota": "h04_tangos_boleros 8/15"
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "15",
+   "archivo": "historias_carrusel/h04_tangos_boleros/09.mp4",
+   "imagen": "historias_carrusel/h04_tangos_boleros/09.jpg",
+   "nota": "h04_tangos_boleros 9/15"
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "16",
+   "archivo": "historias_carrusel/h04_tangos_boleros/10.mp4",
+   "imagen": "historias_carrusel/h04_tangos_boleros/10.jpg",
+   "nota": "h04_tangos_boleros 10/15"
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "17",
+   "archivo": "historias_carrusel/h04_tangos_boleros/11.mp4",
+   "imagen": "historias_carrusel/h04_tangos_boleros/11.jpg",
+   "nota": "h04_tangos_boleros 11/15"
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "18",
+   "archivo": "historias_carrusel/h04_tangos_boleros/12.mp4",
+   "imagen": "historias_carrusel/h04_tangos_boleros/12.jpg",
+   "nota": "h04_tangos_boleros 12/15"
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "19",
+   "archivo": "historias_carrusel/h04_tangos_boleros/13.mp4",
+   "imagen": "historias_carrusel/h04_tangos_boleros/13.jpg",
+   "nota": "h04_tangos_boleros 13/15"
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "20",
+   "archivo": "historias_carrusel/h04_tangos_boleros/14.mp4",
+   "imagen": "historias_carrusel/h04_tangos_boleros/14.jpg",
+   "nota": "h04_tangos_boleros 14/15"
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "21",
+   "archivo": "historias_carrusel/h04_tangos_boleros/15.mp4",
+   "imagen": "historias_carrusel/h04_tangos_boleros/15.jpg",
+   "nota": "h04_tangos_boleros 15/15"
+  }
+ ]
+}
