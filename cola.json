@@ -794,53 +794,6 @@
    "imagen_fija": "img/grupos_edad.jpg"
   },
   {
-   "fecha": "2026-12-23",
-   "hora": "07",
-   "tipo": "video",
-   "fuente": "instagram",
-   "ig_media_id": "17944543884319219",
-   "permalink": "https://www.instagram.com/reel/Dc1FffRgZP1/",
-   "nota": "🩰💦 BALLET EN EL AGUA | "
-  },
-  {
-   "fecha": "2026-12-23",
-   "hora": "10",
-   "tipo": "video",
-   "fuente": "repo",
-   "archivo": "video/p35_salonEscenario.mp4",
-   "nota": "p35_salonEscenario",
-   "imagen_fija": "img/p35_salonEscenario.jpg",
-   "serie": "por_que_elegirnos"
-  },
-  {
-   "fecha": "2026-12-23",
-   "hora": "13",
-   "tipo": "video",
-   "fuente": "instagram",
-   "ig_media_id": "17935105421794557",
-   "permalink": "https://www.instagram.com/reel/C_cA7OCO2-A/",
-   "nota": "“En cada punta, un universo de emociones y posibilidades. El trabajo en puntas no es solo"
-  },
-  {
-   "fecha": "2026-12-23",
-   "hora": "17",
-   "tipo": "video",
-   "fuente": "repo",
-   "archivo": "video/p36_barranquilla.mp4",
-   "nota": "p36_barranquilla",
-   "imagen_fija": "img/p36_barranquilla.jpg",
-   "serie": "por_que_elegirnos"
-  },
-  {
-   "fecha": "2026-12-23",
-   "hora": "20",
-   "tipo": "video",
-   "fuente": "instagram",
-   "ig_media_id": "18037205048740342",
-   "permalink": "https://www.instagram.com/reel/DUToIRNAb9m/",
-   "nota": "🌟 ¡Bienvenidos al mágico mundo del Baby Ballet! 🌟"
-  },
-  {
    "fecha": "2026-12-24",
    "hora": "07",
    "tipo": "video",
@@ -1582,6 +1535,53 @@
    "ig_media_id": "18072481045698560",
    "permalink": "https://www.instagram.com/reel/DG6Xc8MPpTJ/",
    "nota": "Nuestro programa de ballet en el Hogar de Paso Santa Rosa de Lima es una iniciativa de lab (corrida desde 2026-12-15 por día de secuencia)"
+  },
+  {
+   "fecha": "2027-01-09",
+   "hora": "07",
+   "tipo": "video",
+   "fuente": "instagram",
+   "ig_media_id": "17944543884319219",
+   "permalink": "https://www.instagram.com/reel/Dc1FffRgZP1/",
+   "nota": "🩰💦 BALLET EN EL AGUA |  (corrida desde 2026-12-23 por día de secuencia)"
+  },
+  {
+   "fecha": "2027-01-09",
+   "hora": "10",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p35_salonEscenario.mp4",
+   "nota": "p35_salonEscenario (corrida desde 2026-12-23 por día de secuencia)",
+   "imagen_fija": "img/p35_salonEscenario.jpg",
+   "serie": "por_que_elegirnos"
+  },
+  {
+   "fecha": "2027-01-09",
+   "hora": "13",
+   "tipo": "video",
+   "fuente": "instagram",
+   "ig_media_id": "17935105421794557",
+   "permalink": "https://www.instagram.com/reel/C_cA7OCO2-A/",
+   "nota": "“En cada punta, un universo de emociones y posibilidades. El trabajo en puntas no es solo (corrida desde 2026-12-23 por día de secuencia)"
+  },
+  {
+   "fecha": "2027-01-09",
+   "hora": "17",
+   "tipo": "video",
+   "fuente": "repo",
+   "archivo": "video/p36_barranquilla.mp4",
+   "nota": "p36_barranquilla (corrida desde 2026-12-23 por día de secuencia)",
+   "imagen_fija": "img/p36_barranquilla.jpg",
+   "serie": "por_que_elegirnos"
+  },
+  {
+   "fecha": "2027-01-09",
+   "hora": "20",
+   "tipo": "video",
+   "fuente": "instagram",
+   "ig_media_id": "18037205048740342",
+   "permalink": "https://www.instagram.com/reel/DUToIRNAb9m/",
+   "nota": "🌟 ¡Bienvenidos al mágico mundo del Baby Ballet! 🌟 (corrida desde 2026-12-23 por día de secuencia)"
   }
  ]
 }
